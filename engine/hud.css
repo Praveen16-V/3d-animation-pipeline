@@ -1,0 +1,53 @@
+html, body { margin: 0; background: #000; overflow: hidden; }
+#stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; transform-origin: 0 0; }
+#c { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+.hud { position: absolute; inset: 0; pointer-events: none; font-family: 'Nirmala UI', 'Noto Sans Tamil', 'Segoe UI', sans-serif; letter-spacing: normal; }
+
+/* Handle badges (replace the channel name) */
+#handles { position: absolute; left: 54px; top: 208px; display: flex; flex-direction: column; gap: 10px; }
+.handle { display: inline-flex; align-items: center; gap: 12px; align-self: flex-start; background: rgba(12,16,22,.6);
+  color: #fff; font-family: 'Segoe UI', Arial, sans-serif; font-weight: 700; font-size: 28px; padding: 8px 18px 8px 10px; border-radius: 14px; }
+.handle svg { width: 40px; height: 40px; flex: none; display: block; }
+body:not([data-platform]) .handle[data-platform="fb"] { display: none; }
+body[data-platform="yt"] .handle[data-platform="fb"] { display: none; }
+body[data-platform="ig"] .handle[data-platform="yt"],
+body[data-platform="ig"] .handle[data-platform="fb"] { display: none; }
+body[data-platform="fb"] .handle[data-platform="yt"] { display: none; }
+
+/* Chips */
+.chip { position: absolute; display: flex; align-items: center; gap: 12px; background: rgba(14,18,26,.82);
+  color: #fff; font-weight: 700; border-radius: 999px; padding: 12px 26px 12px 16px; transform-origin: center; opacity: 0;
+  box-shadow: 0 6px 0 rgba(0,0,0,.35); white-space: nowrap; }
+.chip .ic { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; font-size: 30px; }
+
+/* In-world tags (positioned from 3D) */
+.tag { position: absolute; transform: translate(-50%, -50%); opacity: 0; white-space: nowrap; }
+.tag .pill { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 40px; color: #fff;
+  background: rgba(14,18,26,.86); border-radius: 999px; padding: 12px 28px 12px 16px; box-shadow: 0 6px 0 rgba(0,0,0,.35); }
+.tag .dot { width: 22px; height: 22px; border-radius: 50%; }
+#failTag .dot { background: #ff3b3b; box-shadow: 0 0 18px #ff3b3b; }
+#partTag .dot { background: #31e07a; box-shadow: 0 0 18px #31e07a; }
+#partTag .en { color: #ffd23f; }
+
+/* One-word captions: centre at 73% height (y = 1405) */
+#cap { position: absolute; left: 0; right: 0; top: 1405px; transform: translateY(-50%); text-align: center; }
+#cap span { display: inline-block; white-space: nowrap; font-weight: 700; font-size: 76px; color: #fff; line-height: 1.25;
+  -webkit-text-stroke: 14px #000; paint-order: stroke fill; text-shadow: 5px 6px 0 rgba(0,0,0,.6); transform-origin: center; }
+
+#white { position: absolute; inset: 0; background: #fff8ec; opacity: 0; }
+
+/* End card: subscribe + bell (centre of the safe zone, top) */
+#sub { position: absolute; left: 470px; top: 470px; transform: translate(-50%,-50%) scale(0); opacity: 0; display: flex; align-items: center; gap: 18px; white-space: nowrap; }
+#sub .btn { background: #ff0033; color: #fff; font: 800 46px 'Segoe UI', Arial, sans-serif; letter-spacing: 1px; padding: 18px 40px; border-radius: 999px; box-shadow: 0 7px 0 rgba(0,0,0,.35); }
+#sub .btn.done { background: #3b3e44; color: #e6e6e6; }
+#sub .bell { width: 84px; height: 84px; border-radius: 50%; background: #fff; display: grid; place-items: center; box-shadow: 0 7px 0 rgba(0,0,0,.3); transform-origin: 50% 20%; }
+
+/* Preview player (never shown in render mode) */
+#player { position: fixed; left: 0; right: 0; bottom: 0; height: 64px; display: none; align-items: center; gap: 12px; padding: 0 16px;
+  background: #15181d; color: #dfe4ea; font: 14px 'Segoe UI', Arial, sans-serif; box-sizing: border-box; }
+#player button { background: #2a3038; color: #fff; border: 0; border-radius: 8px; padding: 8px 12px; font: inherit; cursor: pointer; }
+#player button:hover { background: #3a424d; }
+#scrub { flex: 1; accent-color: #ffd23f; }
+#time, #fps { font-variant-numeric: tabular-nums; min-width: 92px; }
+#fps { color: #8b96a3; min-width: 150px; text-align: right; }
+body.preview #player { display: flex; }

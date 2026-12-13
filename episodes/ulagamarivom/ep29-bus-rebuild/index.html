@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ta">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bus turning · EP29</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/engine/hud.css">
+<style>
+/* Ulagam Arivom uses the same two handles on Instagram and YouTube. */
+body[data-platform="ig"] #handles .handle[data-platform="yt"]{display:inline-flex}
+#cap{left:54px;right:194px;top:1419px}
+#sub{top:490px;filter:drop-shadow(0 6px 11px #0916264a)}
+#tap{position:absolute;left:229px;top:55px;transform-origin:top left}
+#sub .btn.done{background:#132f42;color:white}
+#cap span{font-size:62px;-webkit-text-stroke:10px #07121e;text-shadow:0 5px 9px #000b}
+#partName,#hook,#result{position:absolute;font-weight:800;text-align:center;color:white}
+#hook{left:54px;width:832px;top:370px;font-size:58px;line-height:1.26;paint-order:stroke fill;-webkit-text-stroke:11px #0a1826;text-shadow:0 6px 8px #0008}
+#partName{transform:translate(-50%,-50%);background:#0b1b2be8;border:2px solid #a9e6ee;border-radius:40px;font:700 37px/1.2 'Segoe UI',sans-serif;letter-spacing:1.1px;padding:10px 25px;box-shadow:0 5px 16px #0005;white-space:nowrap}
+#result{font:900 88px/1 'Segoe UI',sans-serif;transform:translate(-50%,-50%);text-shadow:0 3px 8px #051221;paint-order:stroke fill;-webkit-text-stroke:8px #071823}
+#effect{position:absolute;inset:0;background:#ddf6ff;opacity:0}
+#leader{position:absolute;inset:0;filter:drop-shadow(0 2px 4px #000c)}
+@media(max-width:700px){#fps{display:none}#player{gap:4px;padding:0 5px}#scrub{min-width:30px}#player button{padding:6px;font-size:12px}#time{min-width:58px;font-size:11px}}
+</style>
+<div id="stage"><canvas id="c" width="1080" height="1920"></canvas><div class="hud"><div id="handles" data-hud="handles">
+      <div class="handle" data-platform="yt">
+        <svg viewBox="0 0 40 40" aria-label="YouTube"><rect x="1" y="7" width="38" height="26" rx="8" fill="#ff0033"/><path d="M16 13.5 L27.5 20 L16 26.5 Z" fill="#fff"/></svg>
+        @UlagamArivom3D
+      </div>
+      <div class="handle" data-platform="ig">
+        <svg viewBox="0 0 40 40" aria-label="Instagram"><defs><radialGradient id="ig" cx="0.3" cy="1.05" r="1.2"><stop offset="0" stop-color="#fdd56b"/><stop offset="0.25" stop-color="#fa8e2c"/><stop offset="0.55" stop-color="#e0306e"/><stop offset="0.85" stop-color="#8d3ac6"/><stop offset="1" stop-color="#4f5bd5"/></radialGradient></defs>
+          <rect x="2" y="2" width="36" height="36" rx="10" fill="url(#ig)"/><rect x="9" y="9" width="22" height="22" rx="7" fill="none" stroke="#fff" stroke-width="3"/><circle cx="20" cy="20" r="5.3" fill="none" stroke="#fff" stroke-width="3"/><circle cx="27.3" cy="12.7" r="1.8" fill="#fff"/></svg>
+        @ulagamarivom
+      </div>
+      <div class="handle" data-platform="fb">
+        <svg viewBox="0 0 40 40" aria-label="Facebook"><circle cx="20" cy="20" r="18" fill="#1877f2"/><path d="M25.5 25.5 L26.5 20 H22 V16.8 C22 15.2 22.7 14 25 14 H26.8 V9.3 C25.7 9.1 24.3 9 23.1 9 C19.1 9 16.5 11.4 16.5 15.9 V20 H12 V25.5 H16.5 V37.6 C17.6 37.9 18.8 38 20 38 C20.7 38 21.3 37.9 22 37.8 V25.5 Z" fill="#fff"/></svg>
+        @ulagamarivom
+      </div>
+    </div>
+    <div id="effect"></div>
+    <div id="hook" data-hud="hook">பின் சக்கரம் மட்டும் <span style="color:#ffcf55">ஏன் ஏறுது?</span></div>
+    <svg id="leader" width="1080" height="1920">
+      <path id="line" stroke="#c8f4ff" stroke-width="3" fill="none"/>
+      <circle id="pin" r="17" fill="#101f3230" stroke="#ffdb77" stroke-width="5"/>
+    </svg>
+    <div id="result" data-hud="outcome"></div>
+    <div id="sub" data-hud="subscribe">
+      <div class="btn" id="subscribeLabel">SUBSCRIBE</div>
+      <div class="bell" id="bell">
+        <svg viewBox="0 0 64 64" width="58" height="58" fill="currentColor">
+          <path d="M28 9a4 4 0 0 1 8 0v2q13 3 13 21v6l5 8q2 4-3 4H13q-5 0-3-4l5-8v-6q0-18 13-21ZM25 53a7 7 0 0 0 14 0"/>
+          <path id="chime" d="M12 13Q4 20 5 31M52 13q8 7 7 18" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <svg id="tap" viewBox="0 0 54 66" width="48" height="60"><path d="M4 4L48 36L29 38L40 56L29 62L18 43L5 56Z" fill="white" stroke="#112335" stroke-width="5" stroke-linejoin="round"/></svg>
+    </div>
+    <div id="partName" data-hud="part name"></div><div id="cap"><span id="word" data-hud="caption"></span></div></div></div>
+<div id="player">
+  <button id="play">Pause</button>
+  <button id="prev" aria-label="Previous frame">◀ 1f</button>
+  <button id="next" aria-label="Next frame">1f ▶</button>
+  <input id="scrub" type="range" aria-label="Seek" min="0" max="239">
+  <span id="time"></span><span id="fps"></span>
+</div>
+<audio id="voice" src="/voice.mp3" preload="auto"></audio><script type="importmap">
+{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}
+</script>
+<script>
+  // Apply the export platform before the first frame, including in render mode.
+  const exportPlatform = new URLSearchParams(location.search).get('platform');
+  if (['yt','ig','fb'].includes(exportPlatform)) document.body.dataset.platform = exportPlatform;
+</script>
+<script type="module" src="/engine/ulag-review.js"></script>

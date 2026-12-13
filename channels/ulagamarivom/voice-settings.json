@@ -1,0 +1,16 @@
+{
+  "engine": "auto",
+  "geminiModel": "gemini-3.8-flash-tts",
+  "geminiVoice": "ta-in-assistant-3",
+  "geminiStyle": "Calm, warm, crystal-clear conversational spoken Tamil (pechu tamizh) female teacher explaining smoothly at a brisk natural flow (~155 words per minute, ~2.55 words per second), crisp articulation, minimal pauses between clauses, never slow or overly dramatic",
+  "edgeVoice": "ta-IN-PallaviNeural",
+  "rate": "+8%",
+  "speechTempo": 1.2,
+  "bedStyle": "calm",
+  "fps": 30,
+  "leadSeconds": 0.035,
+  "breathSeconds": 0.22,
+  "tailSeconds": 0.4,
+  "lufs": -14.5,
+  "referenceEpisode": "episode-022"
+}

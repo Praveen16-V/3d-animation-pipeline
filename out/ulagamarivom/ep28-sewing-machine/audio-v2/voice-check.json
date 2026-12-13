@@ -1,0 +1,137 @@
+{
+  "channel": "ulagamarivom",
+  "episode": "ep28-sewing-machine",
+  "duration": 79.23333333333333,
+  "words": 196,
+  "wordsPerSecond": 2.47,
+  "lines": [
+    {
+      "line": 1,
+      "beat": "Opening",
+      "start": 0.0,
+      "end": 5.9,
+      "speechSeconds": 5.625,
+      "slotSeconds": 5.9,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "ஊசி கீழ போயிட்டு அதே வழியா மேல வந்துடுது… அப்ப நூலும் கூடவே வந்துடணுமே? தையல் எப்படி நிக்குது?"
+    },
+    {
+      "line": 2,
+      "beat": "Needle loop",
+      "start": 5.9,
+      "end": 15.967,
+      "speechSeconds": 9.783,
+      "slotSeconds": 10.067,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "நம்ம கையால தைக்கும்போது ஊசி முழுசா துணிக்கு அந்தப் பக்கம் போகும். மெஷின்ல ஊசியோட ஓட்டை நுனிக்குப் பக்கத்துல இருக்கு. ஊசி கொஞ்சம் மேல வந்ததும், துணிக்குக் கீழ நூல் ஒரு சின்ன வளையமா மடங்குது."
+    },
+    {
+      "line": 3,
+      "beat": "Rotary hook",
+      "start": 15.967,
+      "end": 24.3,
+      "speechSeconds": 8.072,
+      "slotSeconds": 8.333,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "ஆனா அந்த வளையத்த அப்படியே விட்டா அது மறைஞ்சிடும். ஊசி மேல வர்ற அதே நேரத்துல கீழ சுத்துற ஒரு கொக்கி அந்த நூலப் பிடிச்சு இழுக்குது. இதுதான் Rotary Hook."
+    },
+    {
+      "line": 4,
+      "beat": "Bobbin",
+      "start": 24.3,
+      "end": 34.667,
+      "speechSeconds": 10.111,
+      "slotSeconds": 10.367,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "இப்ப கொக்கி நூலச் சுத்திக் கொண்டு போனாலும், அது எதையாவது பிடிச்சாதானே தையல் நிக்கும்? இதோ, கீழ ஒரு சின்ன நூல் சுருள். இது Bobbin. சிவப்பு வளையம் அதைச் சுத்தி வந்து நீல நூல மாட்டிக்குது."
+    },
+    {
+      "line": 5,
+      "beat": "Take-up lever",
+      "start": 34.667,
+      "end": 46.0,
+      "speechSeconds": 11.051,
+      "slotSeconds": 11.333,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "பிடிச்சாச்சு. ஆனா கீழ இன்னும் நூல் தொங்குதே! மேல இருக்குற Take-up Lever மேல எழுந்து அந்தத் தொங்குற நூலை இழுக்குது. இப்ப ரெண்டு நூலும் துணிக்கு நடுவுல இறுக்கமா மாட்டிக்குது. இதுதான் Lockstitch!"
+    },
+    {
+      "line": 6,
+      "beat": "Feed dogs",
+      "start": 46.0,
+      "end": 58.5,
+      "speechSeconds": 12.222,
+      "slotSeconds": 12.5,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "ஒரு தையல் முடிஞ்சது. துணி நகரலன்னா அடுத்த தையலும் அதே ஓட்டைலதான் விழும். ஊசி வெளிய வந்ததும் இந்தச் சின்னப் பற்கள் மேல எழும்பி, துணிய கொஞ்சம் தள்ளும். இதுதான் Feed Dogs. அடுத்த தையல் சரியான இடத்துல விழும்."
+    },
+    {
+      "line": 7,
+      "beat": "Payoff",
+      "start": 58.5,
+      "end": 69.5,
+      "speechSeconds": 10.72,
+      "slotSeconds": 11.0,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "இப்ப வேகமா பாருங்க. மேல ஊசி போயிட்டு வர்றது மட்டும்தான் நமக்குத் தெரியும். ஆனா கீழ அந்தச் சின்னக் கொக்கி ஒவ்வொரு தடவையும் ரெண்டு நூலையும் சேர்த்து மாட்டிக்கிட்டே இருக்கு. அதனாலதான் இழுத்தாலும் இந்தத் தையல் பிரியல!"
+    },
+    {
+      "line": 8,
+      "beat": "Recap",
+      "start": 69.5,
+      "end": 73.133,
+      "speechSeconds": 3.363,
+      "slotSeconds": 3.633,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "இப்ப நீங்க ஒரு தையல் மெஷின் எப்படி வேலை செய்யுதுன்னு ஜீரோல இருந்து பாத்துட்டீங்க!"
+    },
+    {
+      "line": 9,
+      "beat": "Subscribe",
+      "start": 73.133,
+      "end": 78.8,
+      "speechSeconds": 5.387,
+      "slotSeconds": 5.667,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "இதே மாதிரி நம்ம தினமும் பயன்படுத்துற பொருட்களுக்குள்ள என்ன நடக்குதுன்னு தெரிஞ்சுக்க, உலகம் அறிவோம் சேனலை சப்ஸ்கிரைப் பண்ணுங்க!"
+    }
+  ],
+  "cues": [
+    {
+      "time": 0.0,
+      "type": "hook"
+    },
+    {
+      "time": 5.9,
+      "type": "measure"
+    },
+    {
+      "time": 15.967,
+      "type": "measure"
+    },
+    {
+      "time": 24.3,
+      "type": "reveal"
+    },
+    {
+      "time": 34.667,
+      "type": "detail"
+    },
+    {
+      "time": 46.0,
+      "type": "measure"
+    },
+    {
+      "time": 58.5,
+      "type": "reveal"
+    },
+    {
+      "time": 69.5,
+      "type": "detail"
+    },
+    {
+      "time": 73.133,
+      "type": "measure"
+    }
+  ]
+}

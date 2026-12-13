@@ -1,0 +1,123 @@
+{
+  "channel": "ulagamarivom",
+  "episode": "ep29-railway-points",
+  "duration": 58.666666666666664,
+  "words": 135,
+  "wordsPerSecond": 2.3,
+  "lines": [
+    {
+      "line": 1,
+      "beat": "1 · Hook",
+      "start": 0.0,
+      "end": 4.467,
+      "speechSeconds": 4.202,
+      "slotSeconds": 4.467,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "ரயில்ல ஸ்டியரிங் இல்லையே… அப்போ எந்தத் தண்டவாளத்துல போகணும்னு எப்படி முடிவு ஆகுது?"
+    },
+    {
+      "line": 2,
+      "beat": "2 · Rewind and analogy",
+      "start": 4.467,
+      "end": 10.833,
+      "speechSeconds": 6.084,
+      "slotSeconds": 6.367,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "ஒரு செகண்ட் பின்னாடி போவோம். ரோட்டுல டிரைவர் சக்கரத்தைத் திருப்புவாரு… ஆனா இங்க சக்கரத்தைத் திருப்புறதே தண்டவாளம்தான்!"
+    },
+    {
+      "line": 3,
+      "beat": "3 · Flange",
+      "start": 10.833,
+      "end": 19.2,
+      "speechSeconds": 8.094,
+      "slotSeconds": 8.367,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "ரயில் சக்கரத்தோட உள்பக்கம் பாருங்க, ஒரு விளிம்பு நீட்டிக்கிட்டு இருக்கு. இது Flange. இது தண்டவாளத்தோட உள்பக்கமா ஒட்டிப் போறதால, சக்கரம் வெளிய நழுவாது."
+    },
+    {
+      "line": 4,
+      "beat": "4 · Switch rail",
+      "start": 19.2,
+      "end": 28.233,
+      "speechSeconds": 8.766,
+      "slotSeconds": 9.033,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "இப்ப இந்தப் பிரிவுக்கு முன்னாடி பாருங்க. ரெண்டு மெலிசான கூர்மையான தண்டவாளம் ஒண்ணா பக்கவாட்டுல நகருது. இது Switch Rail, நம்ம ஊர்ல பாயிண்ட்னு சொல்லுவாங்க."
+    },
+    {
+      "line": 5,
+      "beat": "5 · Guidance",
+      "start": 28.233,
+      "end": 37.333,
+      "speechSeconds": 8.841,
+      "slotSeconds": 9.1,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "ஒட்டி நிக்குற தண்டவாளம் Flange-அ இந்தப் பக்கம் தள்ளுது. மறுபக்கம் இருக்குற இடைவெளி வழியா அடுத்த Flange போயிடுது. அதனால முழு ரயிலும் இந்தப் பாதைக்கு மாறுது!"
+    },
+    {
+      "line": 6,
+      "beat": "6 · Point machine",
+      "start": 37.333,
+      "end": 44.767,
+      "speechSeconds": 7.165,
+      "slotSeconds": 7.433,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "இந்தத் தண்டவாளங்களை நகர்த்துறது பக்கத்துல இருக்குற இந்த மோட்டார். இது Point Machine. பாதை செட் ஆனதும் இது லாக் ஆகிடும். லாக் ஆனாதான் ரயிலுக்கு சிக்னல் கிடைக்கும்."
+    },
+    {
+      "line": 7,
+      "beat": "7 · Replay proof",
+      "start": 44.767,
+      "end": 51.567,
+      "speechSeconds": 6.542,
+      "slotSeconds": 6.8,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "இப்ப தண்டவாளம் காலியா இருக்கும்போது பாயிண்டை மறுபடியும் மாத்துறோம். அதே இடம், அதே ரயில்… இந்த முறை நேரா போகுது!"
+    },
+    {
+      "line": 8,
+      "beat": "8 · Recap and subscribe",
+      "start": 51.567,
+      "end": 58.267,
+      "speechSeconds": 6.434,
+      "slotSeconds": 6.7,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "இப்ப நீங்க ஸ்டியரிங் இல்லாம ரயில் எப்படி தண்டவாளம் மாறுதுன்னு ஜீரோல இருந்து பாத்துட்டீங்க! இன்னும் இதுமாதிரி தெரிஞ்சுக்க, உலகம் அறிவோம் சேனலை சப்ஸ்க்ரைப் பண்ணுங்க!"
+    }
+  ],
+  "cues": [
+    {
+      "time": 0.0,
+      "type": "hook"
+    },
+    {
+      "time": 4.467,
+      "type": "measure"
+    },
+    {
+      "time": 10.833,
+      "type": "detail"
+    },
+    {
+      "time": 19.2,
+      "type": "reveal"
+    },
+    {
+      "time": 28.233,
+      "type": "detail"
+    },
+    {
+      "time": 37.333,
+      "type": "reveal"
+    },
+    {
+      "time": 44.767,
+      "type": "reveal"
+    },
+    {
+      "time": 51.567,
+      "type": "measure"
+    }
+  ]
+}

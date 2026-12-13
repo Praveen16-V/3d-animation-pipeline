@@ -1,0 +1,175 @@
+{
+  "channel": "ulagamarivom",
+  "episode": "ep27-jcb",
+  "duration": 106.0,
+  "words": 242,
+  "wordsPerSecond": 2.28,
+  "lines": [
+    {
+      "line": 1,
+      "beat": "hook + tractor fail",
+      "start": 0.0,
+      "end": 11.4,
+      "speechSeconds": 11.136,
+      "slotSeconds": 11.4,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "பத்து பேர் கடப்பாறையால நெம்பிப் பாத்தும் அசையாத பாறைய, வெறும் எண்ணெய்ய வச்சு JCB ஒரே கையால எப்படி தூக்குது? சரி, டிராக்டர்ல இரும்புக் கயிறு கட்டி இழுத்தா மண்ணைத் தோண்ட முடியுமா? முடியாது, கயிறு அறுந்துடும்!"
+    },
+    {
+      "line": 2,
+      "beat": "step 1 hydraulic oil + pascal",
+      "start": 11.4,
+      "end": 25.5,
+      "speechSeconds": 13.819,
+      "slotSeconds": 14.1,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "அப்போ ஒரு சிரிஞ்ச்ல காத்த அடைச்சு அழுத்தினா? காத்து பஞ்சு மாதிரி அமுங்கிடும். அதுக்கு பதிலா உள்ள அமுங்காத எண்ணெய்ய நிரப்பி, சின்ன பிஸ்டன்ல அழுத்துனா பெரிய பிஸ்டன் நூறு மடங்கு பலத்தோட மேல தூக்கும். இது Pascal's Law, இதுதான் Hydraulic Oil!"
+    },
+    {
+      "line": 3,
+      "beat": "step 2 pump + cylinder",
+      "start": 25.5,
+      "end": 40.6,
+      "speechSeconds": 14.814,
+      "slotSeconds": 15.1,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "ஆனா கையால எவ்ளோ நேரம் அழுத்துறது? அதனால JCB டீசல் எஞ்சின் ஒரு பம்பை சுத்தி, கார் டயர விட நூத்தி பத்து மடங்கு அழுத்தத்துல எண்ணெய்ய தள்ளுது. இது Hydraulic Pump. அந்த எண்ணெய் ஒரு பக்கமா போனா இரும்புக் கம்பி வெளியே தள்ளும், மறுபக்கமா போனா உள்ள இழுக்கும். இது Hydraulic Cylinder."
+    },
+    {
+      "line": 4,
+      "beat": "step 3 spool valve",
+      "start": 40.6,
+      "end": 57.733,
+      "speechSeconds": 16.874,
+      "slotSeconds": 17.133,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "ஆனா பம்ப் விடாம எண்ணெய்ய தள்ளிக்கிட்டே இருந்தா, எல்லா கையும் ஒரே நேரத்துல தாறுமாறா ஆடுமே! அதனால டிரைவர் லீவரை நகர்த்தும்போது, உள்ள இருக்குற சின்ன இரும்புக் குச்சி சரியான ஓட்டைய மட்டும் திறந்து எண்ணெய்ய அனுப்புது. இது Spool Valve. விரல் அசைவுக்கே டன் கணக்குல எடை கட்டுப்படுது."
+    },
+    {
+      "line": 5,
+      "beat": "step 4 boom dipper bucket",
+      "start": 57.733,
+      "end": 68.567,
+      "speechSeconds": 10.571,
+      "slotSeconds": 10.833,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "இப்போ இந்த மூணு சிலிண்டரையும் மனுஷனோட தோள், முழங்கை, மணிக்கட்டு மாதிரி இணைச்சா — Boom, Dipper, Bucket! கிட்டத்தட்ட ஆறு டன் பலத்துல, அந்த பெரிய பாறைய அசால்ட்டா அள்ளித் தூக்கிடும்!"
+    },
+    {
+      "line": 6,
+      "beat": "step 5 stabilizer legs",
+      "start": 68.567,
+      "end": 82.667,
+      "speechSeconds": 13.834,
+      "slotSeconds": 14.1,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "ஆனா பாறைய தூக்கின உடனே, ரப்பர் டயர் மேல நிக்கிற JCB பின்னாடி சாய்ஞ்சு கவிழ்ந்துடுமே! அதனால தோண்டுறதுக்கு முன்னாடி, பின்னாடி ரெண்டு இரும்புக் கால் கீழ இறங்கி டயரையே மேல தூக்கி நிறுத்துது. இது Stabilizer Legs!"
+    },
+    {
+      "line": 7,
+      "beat": "step 6 surprise relief valve",
+      "start": 82.667,
+      "end": 97.2,
+      "speechSeconds": 14.275,
+      "slotSeconds": 14.533,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "இங்கதான் பலருக்கு தெரியாத ஒரு ரகசியம்! தோண்டும்போது கீழ உடையாத பெரிய பாறை தட்டுனா, அழுத்தம் ஏறி பைப் வெடிச்சுடாதா? வெடிக்காது — அழுத்தம் எல்லை தாண்டின அடுத்த செகண்ட், உள்ள இருக்குற ஒரு ஸ்பிரிங் கதவு திறந்து எண்ணெய்ய டேங்க்கே திருப்பி அனுப்பிடும். இது Relief Valve!"
+    },
+    {
+      "line": 8,
+      "beat": "payoff + cta",
+      "start": 97.2,
+      "end": 105.6,
+      "speechSeconds": 8.143,
+      "slotSeconds": 8.4,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "வாழ்த்துக்கள், Zero-ல இருந்து நீங்க ஒரு JCB செஞ்சுட்டீங்க! ரோட்டுல நின்னு JCB வேடிக்கை பாத்தவங்க கமெண்ட்ல சொல்லுங்க — அடுத்தது எந்த மெஷின் build பண்ணலாம்?"
+    }
+  ],
+  "cues": [
+    {
+      "time": 0.0,
+      "type": "hook"
+    },
+    {
+      "time": 2.819,
+      "type": "fail"
+    },
+    {
+      "time": 10.28,
+      "type": "fail"
+    },
+    {
+      "time": 11.4,
+      "type": "measure"
+    },
+    {
+      "time": 15.304,
+      "type": "fail"
+    },
+    {
+      "time": 23.595,
+      "type": "check"
+    },
+    {
+      "time": 25.5,
+      "type": "measure"
+    },
+    {
+      "time": 32.646,
+      "type": "check"
+    },
+    {
+      "time": 39.164,
+      "type": "check"
+    },
+    {
+      "time": 40.6,
+      "type": "measure"
+    },
+    {
+      "time": 45.697,
+      "type": "fail"
+    },
+    {
+      "time": 52.784,
+      "type": "check"
+    },
+    {
+      "time": 57.733,
+      "type": "measure"
+    },
+    {
+      "time": 64.322,
+      "type": "check"
+    },
+    {
+      "time": 68.567,
+      "type": "measure"
+    },
+    {
+      "time": 73.443,
+      "type": "fail"
+    },
+    {
+      "time": 80.775,
+      "type": "check"
+    },
+    {
+      "time": 82.667,
+      "type": "reveal"
+    },
+    {
+      "time": 87.555,
+      "type": "fail"
+    },
+    {
+      "time": 95.549,
+      "type": "check"
+    },
+    {
+      "time": 97.2,
+      "type": "detail"
+    }
+  ]
+}

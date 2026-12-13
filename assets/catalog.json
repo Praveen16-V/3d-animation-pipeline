@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "tamil-kitchen",
+      "name": "Tamil Nadu Kitchen Room",
+      "category": "environment",
+      "type": "procedural",
+      "module": "/assets/procedural/tamil-kitchen.js",
+      "export": "makeRoom",
+      "tags": ["kitchen", "room", "interior", "tamil-nadu", "red-oxide", "window"],
+      "channels": ["ulagamarivom"],
+      "description": "Red-oxide & cream tiled floor, grilled window with golden-hour sky, granite counter, gas stove, steel vessels, and Tamil tear-off calendar."
+    },
+    {
+      "id": "steel-almirah",
+      "name": "Steel Almirah (Beero)",
+      "category": "furniture",
+      "type": "procedural",
+      "module": "/assets/procedural/steel-almirah.js",
+      "export": "makeAlmirah",
+      "tags": ["almirah", "beero", "cupboard", "sarees", "tamil-nadu"],
+      "channels": ["ulagamarivom"],
+      "description": "Pressed-panel steel almirah with hinged doors, inner mirror, brass lock, zari-bordered sarees, locker box, and folded bedsheets."
+    },
+    {
+      "id": "curd-tray",
+      "name": "Curd Kinnam & Ice Tray",
+      "category": "prop",
+      "type": "procedural",
+      "module": "/assets/procedural/curd-tray.js",
+      "export": "makeCurdTray",
+      "tags": ["curd", "thayir", "ice", "tray", "kitchen", "prop"],
+      "channels": ["ulagamarivom"],
+      "description": "Steel tray holding a steel kinnam of curd and an ice block, with setState(0..1) animation from fresh/frozen to melted/sour."
+    },
+    {
+      "id": "compressor",
+      "name": "Hermetic Reciprocating Compressor",
+      "category": "machine-part",
+      "type": "procedural",
+      "module": "/assets/procedural/refrigerator.js",
+      "export": "makeCompressor",
+      "tags": ["compressor", "r600a", "fridge", "appliance", "engineering"],
+      "channels": ["ulagamarivom"],
+      "description": "Welded two-piece dome compressor on rubber grommets with rating label, terminal cover, power cable, copper stubs, and highlight shell."
+    },
+    {
+      "id": "refrigerator",
+      "name": "Single-Door Direct-Cool Refrigerator",
+      "category": "appliance",
+      "type": "procedural",
+      "module": "/assets/procedural/refrigerator.js",
+      "export": "makeFridge",
+      "tags": ["fridge", "refrigerator", "cutaway", "condenser", "evaporator", "capillary"],
+      "channels": ["ulagamarivom"],
+      "description": "Floral maroon door, removable opaque cutaway side/top panels with PU foam edges, interior shelves/veggies, and full back refrigeration circuit."
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "duration": 71.96666666666667,
+  "words": 171,
+  "wordsPerSecond": 2.38,
+  "lines": [
+    {
+      "line": 1,
+      "beat": "hook + naive",
+      "start": 0.0,
+      "end": 8.2,
+      "speechSeconds": 7.914,
+      "slotSeconds": 8.2,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "இந்த ஃப்ரிட்ஜ் உள்ள குளிர வைக்குது… ஆனா பின்னாடி அனல் அடிக்குதே! சரி, ஒரு பெட்டிக்குள்ள ஃபேன் வெச்சு காத்து ஓட்டினா குளிருமா? அப்படியே முடியாது!"
+    },
+    {
+      "line": 2,
+      "beat": "step 1 compressor",
+      "start": 8.2,
+      "end": 18.467,
+      "speechSeconds": 10.011,
+      "slotSeconds": 10.267,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "ஏன்னா ஃபேன் காத்தை சுத்த மட்டும் தான் செய்யும், சூட்டை வெளியே எடுக்காது. அதனால ஒரு பைப்புக்குள்ள R600a வாயுவை சுத்த விட்டு, அதை அழுத்தி தள்ள ஒரு பம்ப் வைக்கிறோம். இது Compressor."
+    },
+    {
+      "line": 3,
+      "beat": "step 2 condenser",
+      "start": 18.467,
+      "end": 29.633,
+      "speechSeconds": 10.911,
+      "slotSeconds": 11.167,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "ஆனா அழுத்தினா வாயு ரொம்ப சூடாயிடும். அதனால ஃப்ரிட்ஜ் பின்னாடி கருப்பு கம்பி வலை மாதிரி ஒரு நீளமான குழாய் வைக்கிறோம். இது Condenser. அந்த சூடு இங்கதான் வெளியேறுது. அதனால தமிழ்நாட்டு வெயில்ல, ஃப்ரிட்ஜை சுவரை ஒட்டி வைக்காதீங்க."
+    },
+    {
+      "line": 4,
+      "beat": "step 3 capillary",
+      "start": 29.633,
+      "end": 43.167,
+      "speechSeconds": 13.255,
+      "slotSeconds": 13.533,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "சூடு போனதும் வாயு திரவமா மாறிடும், ஆனா இன்னும் அதிக அழுத்தத்துல இருக்கு. அதனால அதை முடி மாதிரி ஒரு மெல்லிய குழாய் வழியா அனுப்புறோம். இது Capillary Tube. வெளியே வந்ததும் அழுத்தம் திடீர்னு குறைஞ்சு, ஜில்லுனு ஆயிடும்."
+    },
+    {
+      "line": 5,
+      "beat": "step 4 evaporator",
+      "start": 43.167,
+      "end": 55.7,
+      "speechSeconds": 12.268,
+      "slotSeconds": 12.533,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "ஆனா இந்த குளிர் ஃப்ரீசர் உள்ள வரணுமே! அதனால ஃப்ரீசர் சுவருக்குள்ள இன்னொரு குழாய் வைக்கிறோம். இது Evaporator. அங்க அந்த திரவம் கொதிச்சு ஆவியாகும்போது, உள்ள இருக்குற சூட்டை உறிஞ்சிடும். ஃப்ரீசர் மைனஸ் பதினெட்டு டிகிரிக்கு வந்துடும்."
+    },
+    {
+      "line": 6,
+      "beat": "surprise",
+      "start": 55.7,
+      "end": 64.733,
+      "speechSeconds": 8.754,
+      "slotSeconds": 9.033,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "இங்கதான் பலருக்கு தெரியாத ஒரு விஷயம்! ஃப்ரிட்ஜ் குளிரை உருவாக்கவே இல்ல. உள்ள இருக்குற சூட்டை எடுத்து, பின்னாடி வெளியே தள்ளுது. அதனால தான் உள்ள குளிருது, பின்னாடி அனல் அடிக்குது!"
+    },
+    {
+      "line": 7,
+      "beat": "payoff",
+      "start": 64.733,
+      "end": 71.567,
+      "speechSeconds": 6.562,
+      "slotSeconds": 6.833,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "வாழ்த்துக்கள், நீங்க ஒரு ஃப்ரிட்ஜை செஞ்சுட்டீங்க! அடுத்தது என்ன மெஷின இப்படி Zero-ல இருந்து build பண்ணலாம்னு கமெண்ட் பண்ணுங்க. சேனலை சப்ஸ்கிரைப் பண்ணிக்கோங்க!"
+    }
+  ],
+  "cues": [
+    {
+      "time": 0.0,
+      "type": "hook"
+    },
+    {
+      "time": 7.553,
+      "type": "fail"
+    },
+    {
+      "time": 8.2,
+      "type": "measure"
+    },
+    {
+      "time": 12.039,
+      "type": "fail"
+    },
+    {
+      "time": 17.545,
+      "type": "check"
+    },
+    {
+      "time": 18.467,
+      "type": "measure"
+    },
+    {
+      "time": 20.138,
+      "type": "fail"
+    },
+    {
+      "time": 24.83,
+      "type": "check"
+    },
+    {
+      "time": 29.633,
+      "type": "measure"
+    },
+    {
+      "time": 34.043,
+      "type": "fail"
+    },
+    {
+      "time": 38.682,
+      "type": "check"
+    },
+    {
+      "time": 43.167,
+      "type": "measure"
+    },
+    {
+      "time": 45.655,
+      "type": "fail"
+    },
+    {
+      "time": 48.845,
+      "type": "check"
+    },
+    {
+      "time": 55.7,
+      "type": "reveal"
+    },
+    {
+      "time": 63.788,
+      "type": "check"
+    },
+    {
+      "time": 64.733,
+      "type": "detail"
+    }
+  ]
+}

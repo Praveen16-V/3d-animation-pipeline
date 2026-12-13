@@ -1,0 +1,15 @@
+{
+  "name": "3d-animation-pipeline",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "node engine/server.mjs",
+    "stills": "node engine/stills.mjs",
+    "render": "node engine/render.mjs",
+    "review": "node .claude/skills/director/scripts/review-frames.mjs"
+  },
+  "dependencies": {
+    "puppeteer-core": "^24.43.1",
+    "three": "^0.180.0"
+  }
+}

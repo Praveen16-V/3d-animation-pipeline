@@ -1,0 +1,51 @@
+/* Nali Animations on-screen layer (own copy of engine/hud.css, Segment Zero style). */
+html, body { margin: 0; background: #000; overflow: hidden; }
+#stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; transform-origin: 0 0; }
+#c { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+.hud { position: absolute; inset: 0; pointer-events: none; font-family: 'Montserrat ExtraBold', 'Montserrat', 'Segoe UI Black', 'Segoe UI', sans-serif; letter-spacing: normal; }
+
+/* Handle badges: YouTube + Instagram, top-left (no Facebook for Nali) */
+#handles { position: absolute; left: 54px; top: 208px; display: flex; flex-direction: column; gap: 6px; opacity: .8; }
+.handle { display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; background: rgba(17,26,36,.32);
+  color: rgba(255,255,255,.88); font-family: 'Segoe UI', Arial, sans-serif; font-weight: 700; font-size: 21px; padding: 4px 12px 4px 6px; border-radius: 10px; }
+.handle svg { width: 26px; height: 26px; flex: none; display: block; }
+body[data-platform="ig"] .handle[data-platform="yt"] { display: none; }
+
+/* HUD chips: small dark rounded pills with an icon; pop in about 6 frames (chipPop in engine/look.js) */
+.chip { position: absolute; display: flex; align-items: center; gap: 12px; background: rgba(17,26,36,.86);
+  color: #fff; font-weight: 700; border-radius: 999px; padding: 12px 26px 12px 16px; transform-origin: center; opacity: 0;
+  box-shadow: 0 6px 0 rgba(0,0,0,.35); white-space: nowrap; }
+.chip .ic { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; font-size: 30px; }
+
+/* In-world tags (positioned from 3D) */
+.tag { position: absolute; transform: translate(-50%, -50%); opacity: 0; white-space: nowrap; }
+.tag .pill { display: flex; align-items: center; gap: 12px; font-weight: 900; font-size: 34px; color: #fff; letter-spacing: .5px;
+  background: rgba(20,24,30,.88); border-radius: 999px; padding: 10px 24px 10px 12px; box-shadow: 0 5px 12px rgba(0,0,0,.35); border: 2px solid rgba(255,255,255,.12); }
+.tag .dot { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-size: 20px; color: #14181e; }
+#failTag .dot { background: #d8392d; box-shadow: 0 0 18px #d8392d; }
+#partTag .dot { background: #f6b821; box-shadow: 0 0 18px #f6b821; }
+
+/* Captions: 1-2 words, hard swap, white heavy text with black stroke and shadow, centre at 70% height (y = 1344) */
+#cap { position: absolute; left: 0; right: 0; top: 1344px; transform: translateY(-50%); text-align: center; }
+#cap span { display: inline-block; white-space: nowrap; font-weight: 900; font-size: 82px; color: #fff; line-height: 1.2; letter-spacing: -0.5px;
+  -webkit-text-stroke: 10px #1b0f08; paint-order: stroke fill; text-shadow: 0 6px 12px rgba(0,0,0,.4); transform-origin: center; }
+
+#white { position: absolute; inset: 0; background: #f3ebdd; opacity: 0; }
+
+/* End card: small red subscribe pill for the last 1-1.5 s, top, clear of the handles */
+#sub { position: absolute; left: 540px; top: 330px; transform: translate(-50%,-50%) scale(0); opacity: 0; display: flex; align-items: center; gap: 14px; white-space: nowrap; }
+#sub .btn { background: #ff0033; color: #fff; font: 800 30px 'Segoe UI', Arial, sans-serif; padding: 10px 26px; border-radius: 999px; box-shadow: 0 4px 10px rgba(0,0,0,.3); }
+#sub .btn.done { background: #3b3e44; color: #e6e6e6; }
+#sub .bell { width: 64px; height: 64px; border-radius: 50%; background: #fff; display: grid; place-items: center; box-shadow: 0 6px 0 rgba(0,0,0,.3); transform-origin: 50% 20%; }
+
+/* Preview player (never shown in render mode) */
+#player { position: fixed; left: 0; right: 0; bottom: 0; height: 64px; display: none; align-items: center; gap: 12px; padding: 0 16px;
+  background: #15181d; color: #dfe4ea; font: 14px 'Segoe UI', Arial, sans-serif; box-sizing: border-box; }
+#player button { background: #2a3038; color: #fff; border: 0; border-radius: 8px; padding: 8px 12px; font: inherit; cursor: pointer; }
+#player button:hover { background: #3a424d; }
+#scrub { flex: 1; accent-color: #f6b821; }
+#time, #fps { font-variant-numeric: tabular-nums; min-width: 92px; }
+#fps { color: #8b96a3; min-width: 150px; text-align: right; }
+body.preview #player { display: flex; }
+
+#sub .bell { display: none; }

@@ -1,0 +1,13 @@
+{
+  "name": "fridge-10s-sample",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "node serve.mjs",
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "puppeteer-core": "^24.43.1",
+    "three": "^0.180.0"
+  }
+}

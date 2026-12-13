@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ta">
+<head>
+<meta charset="utf-8">
+<title>Fridge full episode — preview</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; transform-origin: 0 0; }
+  #c { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+  .hud { position: absolute; inset: 0; pointer-events: none; font-family: 'Nirmala UI', 'Noto Sans Tamil', 'Segoe UI', sans-serif; letter-spacing: normal; }
+  /* Handle badges (replace the channel name) */
+  #handles { position: absolute; left: 54px; top: 208px; display: flex; flex-direction: column; gap: 10px; }
+  .handle { display: inline-flex; align-items: center; gap: 12px; align-self: flex-start; background: rgba(12,16,22,.6);
+    color: #fff; font-family: 'Segoe UI', Arial, sans-serif; font-weight: 700; font-size: 28px; padding: 8px 18px 8px 10px; border-radius: 14px; }
+  .handle svg { width: 40px; height: 40px; flex: none; display: block; }
+  /* Chips */
+  .chip { position: absolute; display: flex; align-items: center; gap: 12px; background: rgba(14,18,26,.82);
+    color: #fff; font-weight: 700; border-radius: 999px; padding: 12px 26px 12px 16px; transform-origin: center; opacity: 0;
+    box-shadow: 0 6px 0 rgba(0,0,0,.35); white-space: nowrap; }
+  .chip .ic { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; font-size: 30px; }
+  #tempChip { right: 200px; top: 212px; font-size: 44px; }
+  #tempChip .ic { background: #ff8a1c; }
+  #checklist { right: 200px; top: 212px; font-size: 34px; padding: 10px 26px 10px 12px; }
+  #checklist .ic { background: #f5b301; color: #1a1300; font-weight: 900; width: 42px; height: 42px; font-size: 28px; }
+  #checklist.done .ic { background: #31e07a; color: #05210f; }
+  /* In-world tags (positioned from 3D) */
+  .tag { position: absolute; transform: translate(-50%, -50%); opacity: 0; white-space: nowrap; }
+  .tag .pill { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 40px; color: #fff;
+    background: rgba(14,18,26,.86); border-radius: 999px; padding: 12px 28px 12px 16px; box-shadow: 0 6px 0 rgba(0,0,0,.35); }
+  .tag .dot { width: 22px; height: 22px; border-radius: 50%; }
+  #failTag .dot { background: #ff3b3b; box-shadow: 0 0 18px #ff3b3b; }
+  #partTag .dot { background: #31e07a; box-shadow: 0 0 18px #31e07a; }
+  #partTag .en { color: #ffd23f; }
+  #skip { position: absolute; left: 0; right: 0; top: 860px; text-align: center; font-weight: 700; font-size: 68px; line-height: 1.45; color: #2a2a2a; opacity: 0; }
+  /* One-word captions: centre at 73% height (owner asked for lower, 11 Dec 2026) */
+  #cap { position: absolute; left: 0; right: 0; top: 1405px; transform: translateY(-50%); text-align: center; }
+  #cap span { display: inline-block; white-space: nowrap; font-weight: 700; font-size: 76px; color: #fff; line-height: 1.25;
+    -webkit-text-stroke: 14px #000; paint-order: stroke fill; text-shadow: 5px 6px 0 rgba(0,0,0,.6); transform-origin: center; }
+  #white { position: absolute; inset: 0; background: #fff8ec; opacity: 0; }
+  /* Preview player (never shown in render mode) */
+  #player { position: fixed; left: 0; right: 0; bottom: 0; height: 64px; display: none; align-items: center; gap: 12px; padding: 0 16px;
+    background: #15181d; color: #dfe4ea; font: 14px 'Segoe UI', Arial, sans-serif; box-sizing: border-box; }
+  #player button { background: #2a3038; color: #fff; border: 0; border-radius: 8px; padding: 8px 12px; font: inherit; cursor: pointer; }
+  #player button:hover { background: #3a424d; }
+  #scrub { flex: 1; accent-color: #ffd23f; }
+  #time, #fps { font-variant-numeric: tabular-nums; min-width: 92px; }
+  #fps { color: #8b96a3; min-width: 150px; text-align: right; }
+  body.preview #player { display: flex; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="c" width="1080" height="1920"></canvas>
+  <div id="white"></div>
+  <div class="hud">
+    <div id="handles" data-hud="handles">
+      <div class="handle">
+        <svg viewBox="0 0 40 40" aria-label="YouTube"><rect x="1" y="7" width="38" height="26" rx="8" fill="#ff0033"/><path d="M16 13.5 L27.5 20 L16 26.5 Z" fill="#fff"/></svg>
+        @UlagamArivom3D
+      </div>
+      <div class="handle">
+        <svg viewBox="0 0 40 40" aria-label="Instagram"><defs><radialGradient id="ig" cx="0.3" cy="1.05" r="1.2"><stop offset="0" stop-color="#fdd56b"/><stop offset="0.25" stop-color="#fa8e2c"/><stop offset="0.55" stop-color="#e0306e"/><stop offset="0.85" stop-color="#8d3ac6"/><stop offset="1" stop-color="#4f5bd5"/></radialGradient></defs>
+          <rect x="2" y="2" width="36" height="36" rx="10" fill="url(#ig)"/><rect x="9" y="9" width="22" height="22" rx="7" fill="none" stroke="#fff" stroke-width="3"/><circle cx="20" cy="20" r="5.3" fill="none" stroke="#fff" stroke-width="3"/><circle cx="27.3" cy="12.7" r="1.8" fill="#fff"/></svg>
+        @ulagamarivom
+      </div>
+    </div>
+    <div id="tempChip" class="chip" data-hud="temp chip"><span class="ic">☀</span>வெப்பம்</div>
+    <div id="checklist" class="chip" data-hud="checklist chip"><span class="ic">?</span>Compressor</div>
+    <div id="failTag" class="tag" data-hud="problem tag"><div class="pill"><span class="dot"></span>தயிர் புளிச்சுடுச்சு</div></div>
+    <svg id="pointer" width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;opacity:0;overflow:visible">
+      <line id="pLine" stroke="#ffd23f" stroke-width="6" stroke-linecap="round" style="filter:drop-shadow(0 3px 2px rgba(0,0,0,.55))"/>
+      <circle id="pRing" fill="none" stroke="#ffd23f" stroke-width="7" style="filter:drop-shadow(0 0 10px rgba(255,210,63,.8))"/>
+      <circle id="pDot" fill="#ffd23f"/>
+    </svg>
+    <div id="partTag" class="tag" data-hud="part tag"><div class="pill"><span class="dot"></span>இது <span class="en">Compressor</span></div></div>
+    <div id="skip"><span data-hud="time-skip text" style="display:inline-block">2 மணி நேரம்<br>கழிச்சு…</span></div>
+    <div id="cap"><span id="capWord" data-hud="caption"></span></div>
+  </div>
+</div>
+<div id="player">
+  <button id="play">⏸ Pause</button>
+  <button id="prev" title="Previous frame (←)">◀ 1f</button>
+  <button id="next" title="Next frame (→)">1f ▶</button>
+  <input id="scrub" type="range" min="0" max="2099" step="1" value="0">
+  <span id="time">0.00 s · f0</span>
+  <span id="fps"></span>
+</div>
+<audio id="voice" src="/voice.mp3" preload="none"></audio>
+<script type="importmap">
+{ "imports": { "three": "/node_modules/three/build/three.module.js", "three/addons/": "/node_modules/three/examples/jsm/" } }
+</script>
+<script type="module" src="/scene.js"></script>
+<script type="module" src="/preview.js"></script>
+</body>
+</html>

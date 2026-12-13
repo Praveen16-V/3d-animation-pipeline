@@ -1,0 +1,137 @@
+{
+  "channel": "ulagamarivom",
+  "episode": "ep30-cinematic",
+  "duration": 46.733333333333334,
+  "words": 112,
+  "wordsPerSecond": 2.4,
+  "lines": [
+    {
+      "line": 1,
+      "beat": "Exposed end",
+      "start": 0.0,
+      "end": 5.133,
+      "speechSeconds": 4.854,
+      "slotSeconds": 5.133,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "இந்த இரும்புத் தடுப்போட திறந்த முனையில கார் நேரா மோதுனா, இரும்பு காருக்குள்ளேயே நுழையலாம்!"
+    },
+    {
+      "line": 2,
+      "beat": "0–4s",
+      "start": 5.133,
+      "end": 9.133,
+      "speechSeconds": 3.724,
+      "slotSeconds": 4.0,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "ஆனா இங்க பாருங்க… அதே இரும்பு எப்படி ரிப்பன் மாதிரி வெளிய வருது?"
+    },
+    {
+      "line": 3,
+      "beat": "4–9s",
+      "start": 9.133,
+      "end": 12.8,
+      "speechSeconds": 3.411,
+      "slotSeconds": 3.667,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "ஒரு செகண்ட், பின்னாடி போவோம். ரோட்டோரம் இந்த இரும்புத் தடுப்பைப் பாத்திருப்பீங்க."
+    },
+    {
+      "line": 4,
+      "beat": "9–14s",
+      "start": 12.8,
+      "end": 16.767,
+      "speechSeconds": 3.688,
+      "slotSeconds": 3.967,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "ஆனா இதோட முனையில, பெட்டி மாதிரி ஒண்ணு இருக்கே… அதைக் கவனிச்சிருக்கீங்களா?"
+    },
+    {
+      "line": 5,
+      "beat": "14–20s",
+      "start": 16.767,
+      "end": 22.8,
+      "speechSeconds": 5.764,
+      "slotSeconds": 6.033,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "இந்த வகைத் தடுப்புல, கார் நேரா மோதும்போது, அந்தப் பெட்டி தண்டவாளத்துல ரயில் போற மாதிரி இந்தத் தடுப்பு மேலேயே நகரும்."
+    },
+    {
+      "line": 6,
+      "beat": "20–27s",
+      "start": 22.8,
+      "end": 28.267,
+      "speechSeconds": 5.2,
+      "slotSeconds": 5.467,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "இப்ப அந்த மஞ்சள் புள்ளியைப் பாருங்க. அலை அலையா இருந்த இரும்புத் தகடு, உள்ள போனதும் தட்டையா மாறுது."
+    },
+    {
+      "line": 7,
+      "beat": "27–31s",
+      "start": 28.267,
+      "end": 31.6,
+      "speechSeconds": 3.071,
+      "slotSeconds": 3.333,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "அப்புறம், காரோட பாதையை விட்டு பக்கவாட்டுல வளைஞ்சு வெளிய வருது!"
+    },
+    {
+      "line": 8,
+      "beat": "31–37s",
+      "start": 31.6,
+      "end": 38.0,
+      "speechSeconds": 6.144,
+      "slotSeconds": 6.4,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "இவ்வளவு இரும்பை வளைக்க சக்தி வேணும்ல? அது எங்கிருந்து வருது? ஓடுற கார்கிட்ட இருந்துதான்! அதனால காரோட வேகம் குறையுது."
+    },
+    {
+      "line": 9,
+      "beat": "37–45s",
+      "start": 38.0,
+      "end": 46.333,
+      "speechSeconds": 8.065,
+      "slotSeconds": 8.333,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "இப்ப நீங்க இந்த இரும்புத் தடுப்பு எப்படி காரோட வேகத்தைக் குறைக்குதுன்னு ஜீரோல இருந்து பாத்துட்டீங்க! இன்னும் இதுமாதிரி தெரிஞ்சுக்க, உலகம் அறிவோம் சேனலை சப்ஸ்க்ரைப் பண்ணுங்க!"
+    }
+  ],
+  "cues": [
+    {
+      "time": 0.0,
+      "type": "hook"
+    },
+    {
+      "time": 5.133,
+      "type": "hook"
+    },
+    {
+      "time": 9.133,
+      "type": "measure"
+    },
+    {
+      "time": 12.8,
+      "type": "measure"
+    },
+    {
+      "time": 16.767,
+      "type": "reveal"
+    },
+    {
+      "time": 22.8,
+      "type": "detail"
+    },
+    {
+      "time": 28.267,
+      "type": "detail"
+    },
+    {
+      "time": 31.6,
+      "type": "reveal"
+    },
+    {
+      "time": 38.0,
+      "type": "measure"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "duration": 52.2,
+  "fps": 30,
+  "pageErrors": [],
+  "nonDeterministicAt": [],
+  "movingFramesPercent": 96,
+  "longestStillSeconds": 0.67,
+  "longestStillEndsAt": 17.8,
+  "frame0": {
+    "brightness": 103,
+    "contrast": 61
+  },
+  "textElementsTagged": 7,
+  "textIssues": {}
+}

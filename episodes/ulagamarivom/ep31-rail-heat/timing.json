@@ -1,0 +1,137 @@
+{
+  "channel": "ulagamarivom",
+  "episode": "ep31-rail-heat",
+  "duration": 46.96666666666667,
+  "words": 99,
+  "wordsPerSecond": 2.11,
+  "lines": [
+    {
+      "line": 1,
+      "beat": "Hook",
+      "start": 0.0,
+      "end": 4.767,
+      "speechSeconds": 4.507,
+      "slotSeconds": 4.767,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "வெயில்ல தண்டவாளம் நீளுமே… இங்க இடைவெளியே இல்லையே! அப்போ எங்க நீளும்?"
+    },
+    {
+      "line": 2,
+      "beat": "Joint",
+      "start": 4.767,
+      "end": 10.467,
+      "speechSeconds": 5.43,
+      "slotSeconds": 5.7,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "முதல்ல இந்த ரெண்டு துண்டைப் பாருங்க. சூடாகி நீளும்போது, நடுவுல விட்டிருக்கிற சின்ன இடைவெளி குறையுது."
+    },
+    {
+      "line": 3,
+      "beat": "Weld",
+      "start": 10.467,
+      "end": 14.667,
+      "speechSeconds": 3.936,
+      "slotSeconds": 4.2,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "ஆனா இங்க, தண்டவாளத் துண்டுகளை ஒண்ணா வெல்டிங் பண்ணியிருக்காங்க. இப்ப என்ன ஆகும்?"
+    },
+    {
+      "line": 4,
+      "beat": "Sleepers",
+      "start": 14.667,
+      "end": 21.967,
+      "speechSeconds": 7.015,
+      "slotSeconds": 7.3,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "இந்த கிளிப்புகள் தண்டவாளத்தை கீழ இருக்கிற கான்கிரீட் கட்டைகளோட பிடிச்சு வைக்குது. அந்தக் கட்டைகள் பக்கவாட்டுல நகராம இந்த ஜல்லிக் கற்கள் தடுக்குது."
+    },
+    {
+      "line": 5,
+      "beat": "Compression",
+      "start": 21.967,
+      "end": 27.967,
+      "speechSeconds": 5.73,
+      "slotSeconds": 6.0,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "அதனால சூடாகும்போது தண்டவாளத்தால இஷ்டத்துக்கு நீள முடியாது. அதுக்குப் பதிலா, இரும்புக்குள்ள அழுத்தம் அதிகமாகுது."
+    },
+    {
+      "line": 6,
+      "beat": "Tension",
+      "start": 27.967,
+      "end": 33.7,
+      "speechSeconds": 5.458,
+      "slotSeconds": 5.733,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "அதுக்காகத்தான் தண்டவாளம் போடும்போதே, வெப்பநிலைக்கு ஏத்த மாதிரி அதை எவ்வளவு இழுத்து இணைக்கணும்னு கணக்கிடுறாங்க."
+    },
+    {
+      "line": 7,
+      "beat": "Buckling",
+      "start": 33.7,
+      "end": 38.133,
+      "speechSeconds": 4.15,
+      "slotSeconds": 4.433,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "ஆனா அந்த அழுத்தம் தாங்க முடியாத அளவுக்கு அதிகமானா… இப்படிப் பக்கவாட்டுல வளைஞ்சிடலாம்!"
+    },
+    {
+      "line": 8,
+      "beat": "Recap",
+      "start": 38.133,
+      "end": 43.467,
+      "speechSeconds": 5.078,
+      "slotSeconds": 5.333,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "இப்ப நீங்க வெயில்ல தண்டவாளம் ஏன் அவ்வளவு சுலபமா வளையறதில்லைன்னு ஜீரோல இருந்து பாத்துட்டீங்க!"
+    },
+    {
+      "line": 9,
+      "beat": "Subscribe",
+      "start": 43.467,
+      "end": 46.533,
+      "speechSeconds": 2.79,
+      "slotSeconds": 3.067,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "இன்னும் இதுமாதிரி தெரிஞ்சுக்க, உலகம் அறிவோம் சேனலை சப்ஸ்க்ரைப் பண்ணுங்க!"
+    }
+  ],
+  "cues": [
+    {
+      "time": 0.0,
+      "type": "hook"
+    },
+    {
+      "time": 4.767,
+      "type": "measure"
+    },
+    {
+      "time": 10.467,
+      "type": "reveal"
+    },
+    {
+      "time": 14.667,
+      "type": "detail"
+    },
+    {
+      "time": 21.967,
+      "type": "measure"
+    },
+    {
+      "time": 27.967,
+      "type": "detail"
+    },
+    {
+      "time": 33.7,
+      "type": "reveal"
+    },
+    {
+      "time": 38.133,
+      "type": "measure"
+    },
+    {
+      "time": 43.467,
+      "type": "detail"
+    }
+  ]
+}

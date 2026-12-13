@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "ep29-railway-points",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["engine/server.mjs", "episodes/ulagamarivom/ep29-railway-points", "5293"],
+      "port": 5293
+    }
+  ]
+}

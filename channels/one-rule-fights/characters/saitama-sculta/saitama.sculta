@@ -1,0 +1,205 @@
+# Saitama in a relaxed A-pose. Coordinates are metres, Z up, with the face toward -Y.
+units("m")
+
+def oval(cx, cy, rx, ry, n=32) = [(cx + rx * cos(2*pi*i/n), cy + ry * sin(2*pi*i/n)) for i in range(n)]
+def suit(m) = m | mat("ochre canvas", color=(0.83, 0.56, 0.17), metallic=0, roughness=0.84)
+def glove(m) = m | mat("oxblood leather", color=(0.49, 0.105, 0.074), metallic=0, roughness=0.59)
+def skin(m) = m | mat("warm skin", color=(0.67, 0.455, 0.34), metallic=0, roughness=0.69)
+def trim(m) = m | mat("charcoal trim", color=(0.12, 0.104, 0.09), metallic=0, roughness=0.56)
+def fabric(m) = m | mat("ivory twill", color=(0.83, 0.80, 0.72), metallic=0, roughness=0.92)
+def soft_box(w, d, h, r) = box(w,d,h) | bevel(all, r)
+def ellipsoid(rx, ry, rz, x, y, z) = sphere(1, segs=40) | scale(rx,ry,rz) | move(x,y,z)
+def stroke(r, points) = sweep(oval(0,0,r,r,12), points)
+
+torso = suit(loft([
+  (0.855, oval(0,0.008,0.066,0.054)),
+  (0.883, oval(0,0.014,0.135,0.082)),
+  (0.937, oval(0,0.011,0.162,0.101)),
+  (1.016, oval(0,0.012,0.160,0.102)),
+  (1.086, oval(0,0.013,0.146,0.089)),
+  (1.178, oval(0,0.009,0.150,0.088)),
+  (1.273, oval(0,0.002,0.168,0.105)),
+  (1.350, oval(0,0.002,0.193,0.116)),
+  (1.414, oval(0,0.012,0.202,0.107)),
+  (1.469, oval(0,0.015,0.185,0.084)),
+  (1.490, oval(0,0.005,0.112,0.062)),
+  (1.512, oval(0,-0.005,0.065,0.047))
+], segs=48) | subsurf(levels=1))
+
+collar = suit(loft([
+  (1.473, oval(0,-0.005,0.069,0.054)),
+  (1.506, oval(0,-0.003,0.065,0.052)),
+  (1.531, oval(0,-0.003,0.062,0.051))
+], segs=40) | subsurf(levels=1))
+
+head = skin(loft([
+  (1.49, oval(0,0.001,0.054,0.045)),
+  (1.55, oval(0,-0.006,0.055,0.05)),
+  (1.574, oval(0,-0.016,0.060,0.066)),
+  (1.598, oval(0,-0.010,0.067,0.075)),
+  (1.627, oval(0,-0.004,0.076,0.084)),
+  (1.657, oval(0,-0.001,0.079,0.082)),
+  (1.683, oval(0,0.001,0.076,0.081)),
+  (1.711, oval(0,0.006,0.077,0.081)),
+  (1.742, oval(0,0.010,0.072,0.076)),
+  (1.770, oval(0,0.012,0.056,0.061)),
+  (1.790, oval(0,0.012,0.024,0.034)),
+  (1.794, oval(0,0.011,0.006,0.007))
+], segs=64) | subsurf(levels=2))
+
+def ear(s) = skin(ellipsoid(0.013,0.017,0.026,s*0.076,0.002,1.649))
+ear_l = ear(1)
+ear_r = ear(-1)
+def ear_shadow(s) = ellipsoid(0.007,0.003,0.014,s*0.080,-0.012,1.650) | mat("ear shadow", color=(0.50,0.29,0.225), roughness=0.81)
+ear_shadow_l = ear_shadow(1)
+ear_shadow_r = ear_shadow(-1)
+
+nose = skin(loft([
+  (1.630, oval(0,-0.078,0.013,0.008,20)),
+  (1.639, oval(0,-0.085,0.017,0.015,20)),
+  (1.649, oval(0,-0.085,0.012,0.011,20)),
+  (1.664, oval(0,-0.077,0.009,0.011,20)),
+  (1.684, oval(0,-0.070,0.009,0.009,20))
+], segs=24) | subsurf(levels=2))
+def nostril(s) = ellipsoid(0.003,0.0018,0.0017,s*0.009,-0.092,1.635) | mat("nostril", color=(0.27,0.146,0.112), roughness=0.93)
+nostril_l = nostril(1)
+nostril_r = nostril(-1)
+
+def eye(s) = ellipsoid(0.017,0.0045,0.0054,s*0.028,-0.082,1.673)
+  | mat("sclera", color=(0.79,0.755,0.68), metallic=0, roughness=0.36)
+def iris(s) = ellipsoid(0.0048,0.0014,0.0049,s*0.026,-0.0858,1.673)
+  | mat("brown iris", color=(0.19,0.125,0.075), metallic=0, roughness=0.29)
+def pupil(s) = ellipsoid(0.0021,0.0008,0.0025,s*0.026,-0.0870,1.673)
+  | mat("pupil", color=(0.051,0.035,0.027), metallic=0, roughness=0.26)
+def brow(s) = stroke(0.0019,[(s*0.013,-0.0794,1.688),(s*0.024,-0.0779,1.689),(s*0.035,-0.0733,1.691),(s*0.045,-0.0665,1.690)])
+  | mat("brow", color=(0.16,0.10,0.077), metallic=0, roughness=0.95)
+def lid(s) = stroke(0.0013,[(s*0.010,-0.0825,1.672),(s*0.019,-0.0847,1.677),(s*0.029,-0.0857,1.6785),(s*0.038,-0.0827,1.677),(s*0.046,-0.0785,1.672)])
+  | mat("lid", color=(0.44,0.265,0.206), roughness=0.83)
+eye_l = eye(1)
+eye_r = eye(-1)
+iris_l = iris(1)
+iris_r = iris(-1)
+pupil_l = pupil(1)
+pupil_r = pupil(-1)
+brow_l = brow(1)
+brow_r = brow(-1)
+lid_l = lid(1)
+lid_r = lid(-1)
+mouth = stroke(0.0017,[(-0.019,-0.083,1.614),(-0.011,-0.087,1.616),(0,-0.089,1.615),(0.011,-0.087,1.616),(0.019,-0.083,1.614)])
+  | mat("mouth line", color=(0.34,0.175,0.136), roughness=0.86)
+
+def sleeve(s) = suit(loft([
+  (0.911, oval(s*0.299,-0.004,0.039,0.033)),
+  (0.965, oval(s*0.290,-0.002,0.043,0.036)),
+  (1.034, oval(s*0.273,0.004,0.055,0.047)),
+  (1.095, oval(s*0.260,0.008,0.055,0.048)),
+  (1.151, oval(s*0.249,0.009,0.048,0.042)),
+  (1.203, oval(s*0.237,0.006,0.055,0.048)),
+  (1.288, oval(s*0.222,0.005,0.067,0.059)),
+  (1.364, oval(s*0.196,0.008,0.073,0.066)),
+  (1.433, oval(s*0.177,0.009,0.062,0.065)),
+  (1.458, oval(s*0.175,0.007,0.040,0.045))
+], segs=40) | subsurf(levels=1))
+sleeve_l = sleeve(1)
+sleeve_r = sleeve(-1)
+def cuff(s) = glove(loft([
+  (0.842, oval(s*0.319,-0.011,0.033,0.025)),
+  (0.878, oval(s*0.310,-0.006,0.036,0.026)),
+  (0.925, oval(s*0.299,-0.003,0.047,0.038)),
+  (0.969, oval(s*0.287,-0.001,0.050,0.040))
+], segs=32) | subsurf(levels=1))
+cuff_l = cuff(1)
+cuff_r = cuff(-1)
+def palm(s) = glove(loft([
+  (0.765, oval(s*0.336,-0.015,0.026,0.015)),
+  (0.785, oval(s*0.334,-0.016,0.041,0.024)),
+  (0.819, oval(s*0.326,-0.013,0.045,0.027)),
+  (0.852, oval(s*0.316,-0.010,0.032,0.025)),
+  (0.875, oval(s*0.312,-0.008,0.032,0.025))
+], segs=32) | subsurf(levels=1))
+palm_l = palm(1)
+palm_r = palm(-1)
+def finger(s, x, tip, r) = glove(loft([
+  (tip, oval(s*x,-0.020,r*0.35,r*0.44,16)),
+  (tip+0.008, oval(s*x,-0.019,r*0.81,r*0.83,16)),
+  ((tip+0.812)/2, oval(s*(x-0.002),-0.015,r,r,16)),
+  (0.812, oval(s*(x-0.008),-0.012,r*1.1,r*1.1,16))
+], segs=20) | subsurf(levels=1))
+finger_index_l = finger(1,0.313,0.732,0.0098)
+finger_middle_l = finger(1,0.334,0.722,0.0098)
+finger_ring_l = finger(1,0.354,0.732,0.0089)
+finger_pinky_l = finger(1,0.371,0.746,0.0077)
+finger_index_r = finger(-1,0.313,0.732,0.0098)
+finger_middle_r = finger(-1,0.334,0.722,0.0098)
+finger_ring_r = finger(-1,0.354,0.732,0.0089)
+finger_pinky_r = finger(-1,0.371,0.746,0.0077)
+def thumb(s) = glove(stroke(0.012,[(s*0.305,-0.013,0.838),(s*0.291,-0.021,0.809),(s*0.286,-0.027,0.784),(s*0.290,-0.031,0.770)]))
+thumb_l = thumb(1)
+thumb_r = thumb(-1)
+
+def leg(s) = suit(loft([
+  (0.128, oval(s*0.120,0.003,0.042,0.047)),
+  (0.230, oval(s*0.117,0.013,0.046,0.049)),
+  (0.320, oval(s*0.113,0.022,0.062,0.061)),
+  (0.420, oval(s*0.106,0.014,0.063,0.063)),
+  (0.501, oval(s*0.101,-0.007,0.057,0.065)),
+  (0.578, oval(s*0.097,-0.002,0.068,0.069)),
+  (0.693, oval(s*0.084,0.007,0.084,0.082)),
+  (0.818, oval(s*0.076,0.009,0.088,0.090)),
+  (0.906, oval(s*0.072,0.011,0.080,0.087)),
+  (0.951, oval(s*0.076,0.013,0.045,0.051))
+], segs=44) | subsurf(levels=1))
+leg_l = leg(1)
+leg_r = leg(-1)
+def boot(s) = glove(loft([
+  (0.020, oval(s*0.120,-0.051,0.055,0.110)),
+  (0.039, oval(s*0.120,-0.054,0.057,0.110)),
+  (0.065, oval(s*0.120,-0.044,0.054,0.098)),
+  (0.089, oval(s*0.120,-0.025,0.050,0.080)),
+  (0.125, oval(s*0.120,-0.002,0.046,0.054)),
+  (0.195, oval(s*0.118,0.006,0.048,0.056)),
+  (0.268, oval(s*0.116,0.016,0.059,0.062)),
+  (0.301, oval(s*0.114,0.019,0.065,0.066))
+], segs=44) | subsurf(levels=1))
+boot_l = boot(1)
+boot_r = boot(-1)
+def sole(s) = trim(loft([
+  (0, oval(s*0.120,-0.046,0.056,0.110)),
+  (0.011, oval(s*0.120,-0.050,0.059,0.115)),
+  (0.030, oval(s*0.120,-0.050,0.058,0.115))
+], segs=40) | subsurf(levels=1))
+sole_l = sole(1)
+sole_r = sole(-1)
+
+belt = trim(loft([
+  (1.040, oval(0,0.012,0.160,0.104)),
+  (1.048, oval(0,0.013,0.162,0.105)),
+  (1.083, oval(0,0.013,0.155,0.100)),
+  (1.089, oval(0,0.013,0.153,0.097))
+], segs=44))
+buckle = soft_box(0.077,0.018,0.056,0.004) | move(0,-0.096,1.066)
+  | mat("satin brass", color=(0.62,0.45,0.24), metallic=0.63, roughness=0.42)
+buckle_inset = trim(soft_box(0.047,0.004,0.027,0.001) | move(0,-0.106,1.065))
+zip_tape = trim(stroke(0.0034,[(0,-0.057,1.526),(0,-0.059,1.490),(0,-0.076,1.451),(0,-0.101,1.404),(0,-0.112,1.352),(0,-0.104,1.301),(0,-0.091,1.220),(0,-0.080,1.137)]))
+zip_pull = soft_box(0.008,0.004,0.022,0.001) | move(0,-0.071,1.482)
+  | mat("zip pull", color=(0.49,0.43,0.29), metallic=0.54, roughness=0.5)
+
+# The cape has a scalloped rear surface and folds away from the legs toward the hem.
+def drape(z, cx, cy, rx, thickness, fullness=0.018) = (z, [(cx + rx*cos(2*pi*i/48), cy + (0.008 + thickness)*sin(2*pi*i/48) + 0.30*fullness*cos(4*pi*i/48)) for i in range(48)])
+cape = fabric(loft([
+  drape(0.405,-0.018,0.283,0.218,0.008,0.032),
+  drape(0.431,-0.016,0.288,0.250,0.009,0.034),
+  drape(0.521,-0.012,0.265,0.260,0.008,0.032),
+  drape(0.752,-0.004,0.224,0.242,0.009,0.026),
+  drape(1.016,0.002,0.179,0.211,0.008,0.023),
+  drape(1.236,0.000,0.137,0.192,0.008,0.017),
+  drape(1.394,0,0.110,0.184,0.008,0.010),
+  drape(1.466,0,0.072,0.169,0.012,0.005),
+  drape(1.487,0,0.027,0.123,0.008,0.003)
+], segs=64) | subsurf(levels=1))
+def cape_strap(s) = fabric(stroke(0.014,[(s*0.135,0.077,1.462),(s*0.136,0.036,1.483),(s*0.133,-0.014,1.483),(s*0.127,-0.052,1.459),(s*0.126,-0.073,1.436)]))
+strap_l = cape_strap(1)
+strap_r = cape_strap(-1)
+def clasp(s) = trim(ellipsoid(0.018,0.007,0.018,s*0.126,-0.082,1.431))
+clasp_l = clasp(1)
+clasp_r = clasp(-1)

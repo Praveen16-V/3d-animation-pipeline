@@ -1,0 +1,165 @@
+{
+  "channel": "nali-animations",
+  "episode": "plane-window-hole",
+  "duration": 41.96666666666667,
+  "words": 158,
+  "wordsPerSecond": 3.76,
+  "lines": [
+    {
+      "line": 1,
+      "beat": "hook",
+      "start": 0.0,
+      "end": 2.567,
+      "speechSeconds": 2.297,
+      "slotSeconds": 2.567,
+      "provider": "gemini:gemini-3.8-flash-tts:Aoede",
+      "text": "They drilled a hole through your plane window. On purpose."
+    },
+    {
+      "line": 2,
+      "beat": "seen",
+      "start": 2.567,
+      "end": 6.133,
+      "speechSeconds": 3.297,
+      "slotSeconds": 3.567,
+      "provider": "gemini:gemini-3.8-flash-tts:Aoede",
+      "text": "You've seen it. A tiny dot, at the bottom, on every flight."
+    },
+    {
+      "line": 3,
+      "beat": "pressure",
+      "start": 6.133,
+      "end": 13.633,
+      "speechSeconds": 7.226,
+      "slotSeconds": 7.5,
+      "provider": "gemini:gemini-3.8-flash-tts:Aoede",
+      "text": "Up high, the air outside is thin and freezing. Inside, the cabin is kept comfortable. That difference pushes on every window, the whole flight."
+    },
+    {
+      "line": 4,
+      "beat": "three",
+      "start": 13.633,
+      "end": 16.033,
+      "speechSeconds": 2.124,
+      "slotSeconds": 2.4,
+      "provider": "gemini:gemini-3.8-flash-tts:Aoede",
+      "text": "So a plane window isn't one pane. It's three."
+    },
+    {
+      "line": 5,
+      "beat": "layers",
+      "start": 16.033,
+      "end": 20.833,
+      "speechSeconds": 4.518,
+      "slotSeconds": 4.8,
+      "provider": "gemini:gemini-3.8-flash-tts:Aoede",
+      "text": "The outer layer takes the push. The middle layer is a backup. The inner layer just protects them from scratches."
+    },
+    {
+      "line": 6,
+      "beat": "trapped",
+      "start": 20.833,
+      "end": 25.233,
+      "speechSeconds": 4.122,
+      "slotSeconds": 4.4,
+      "provider": "gemini:gemini-3.8-flash-tts:Aoede",
+      "text": "But trapped air between the layers would swell and squeeze, like a chip packet on a flight."
+    },
+    {
+      "line": 7,
+      "beat": "hole",
+      "start": 25.233,
+      "end": 26.433,
+      "speechSeconds": 0.937,
+      "slotSeconds": 1.2,
+      "provider": "gemini:gemini-3.8-flash-tts:Aoede",
+      "text": "That's what the hole is for."
+    },
+    {
+      "line": 8,
+      "beat": "flow",
+      "start": 26.433,
+      "end": 30.833,
+      "speechSeconds": 4.132,
+      "slotSeconds": 4.4,
+      "provider": "gemini:gemini-3.8-flash-tts:Aoede",
+      "text": "It lets cabin air flow through, so the outer layer carries the load, and the backup stays fresh."
+    },
+    {
+      "line": 9,
+      "beat": "backup",
+      "start": 30.833,
+      "end": 34.0,
+      "speechSeconds": 2.899,
+      "slotSeconds": 3.167,
+      "provider": "gemini:gemini-3.8-flash-tts:Aoede",
+      "text": "If a layer ever gives out, it's the outer one. And the backup is waiting."
+    },
+    {
+      "line": 10,
+      "beat": "fog",
+      "start": 34.0,
+      "end": 36.867,
+      "speechSeconds": 2.61,
+      "slotSeconds": 2.867,
+      "provider": "gemini:gemini-3.8-flash-tts:Aoede",
+      "text": "The hole also lets moisture out, so your window stays clear."
+    },
+    {
+      "line": 11,
+      "beat": "end",
+      "start": 36.867,
+      "end": 41.567,
+      "speechSeconds": 4.441,
+      "slotSeconds": 4.7,
+      "provider": "gemini:gemini-3.8-flash-tts:Aoede",
+      "text": "So next flight, find that dot. It isn't a flaw. Someone drilled it there, on purpose."
+    }
+  ],
+  "cues": [
+    {
+      "time": 0.0,
+      "type": "hook"
+    },
+    {
+      "time": 2.567,
+      "type": "measure"
+    },
+    {
+      "time": 6.133,
+      "type": "measure"
+    },
+    {
+      "time": 13.633,
+      "type": "measure"
+    },
+    {
+      "time": 16.033,
+      "type": "detail"
+    },
+    {
+      "time": 20.833,
+      "type": "measure"
+    },
+    {
+      "time": 25.233,
+      "type": "reveal"
+    },
+    {
+      "time": 26.433,
+      "type": "detail"
+    },
+    {
+      "time": 30.833,
+      "type": "detail"
+    },
+    {
+      "time": 34.0,
+      "type": "measure"
+    },
+    {
+      "time": 36.867,
+      "type": "reveal"
+    }
+  ]
+}

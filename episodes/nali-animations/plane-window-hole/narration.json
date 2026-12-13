@@ -1,0 +1,15 @@
+{
+  "lines": [
+    {"beat": "hook", "cue": "hook", "text": "They drilled a hole through your plane window. On purpose."},
+    {"beat": "seen", "cue": "measure", "text": "You've seen it. A tiny dot, at the bottom, on every flight."},
+    {"beat": "pressure", "cue": "measure", "text": "Up high, the air outside is thin and freezing. Inside, the cabin is kept comfortable. That difference pushes on every window, the whole flight."},
+    {"beat": "three", "cue": "measure", "text": "So a plane window isn't one pane. It's three."},
+    {"beat": "layers", "cue": "detail", "text": "The outer layer takes the push. The middle layer is a backup. The inner layer just protects them from scratches."},
+    {"beat": "trapped", "cue": "measure", "text": "But trapped air between the layers would swell and squeeze, like a chip packet on a flight."},
+    {"beat": "hole", "cue": "reveal", "text": "That's what the hole is for."},
+    {"beat": "flow", "cue": "detail", "text": "It lets cabin air flow through, so the outer layer carries the load, and the backup stays fresh."},
+    {"beat": "backup", "cue": "detail", "text": "If a layer ever gives out, it's the outer one. And the backup is waiting."},
+    {"beat": "fog", "cue": "measure", "text": "The hole also lets moisture out, so your window stays clear."},
+    {"beat": "end", "cue": "reveal", "text": "So next flight, find that dot. It isn't a flaw. Someone drilled it there, on purpose."}
+  ]
+}

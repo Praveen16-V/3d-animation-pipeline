@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ta">
+<head>
+<meta charset="utf-8">
+<title>Fridge 10s sample</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+  #c { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+  .hud { position: absolute; inset: 0; pointer-events: none; font-family: 'Nirmala UI', 'Noto Sans Tamil', sans-serif; letter-spacing: normal; }
+  /* Brandmark */
+  #brand { position: absolute; left: 54px; top: 206px; display: flex; align-items: center; gap: 12px;
+    background: rgba(15,20,28,.62); color: #fff; font-weight: 700; font-size: 30px; padding: 10px 20px 10px 14px; border-radius: 16px; }
+  #brand .yt { width: 44px; height: 31px; border-radius: 8px; background: #ff0033; position: relative; }
+  #brand .yt::after { content: ''; position: absolute; left: 17px; top: 8px; border-left: 14px solid #fff; border-top: 8px solid transparent; border-bottom: 8px solid transparent; }
+  /* Chips */
+  .chip { position: absolute; display: flex; align-items: center; gap: 12px; background: rgba(14,18,26,.82);
+    color: #fff; font-weight: 700; border-radius: 999px; padding: 12px 26px 12px 16px; transform-origin: center; opacity: 0;
+    box-shadow: 0 6px 0 rgba(0,0,0,.35); white-space: nowrap; }
+  .chip .ic { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; font-size: 30px; }
+  #tempChip { right: 210px; top: 290px; font-size: 44px; }
+  #tempChip .ic { background: #ff8a1c; }
+  #checklist { left: 54px; top: 290px; font-size: 32px; padding: 10px 24px 10px 12px; }
+  #checklist .ic { background: #f5b301; color: #1a1300; font-weight: 900; width: 40px; height: 40px; font-size: 26px; }
+  /* In-world tags (positioned from 3D) */
+  .tag { position: absolute; transform: translate(-50%, -50%); opacity: 0; white-space: nowrap; }
+  .tag .pill { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 40px; color: #fff;
+    background: rgba(14,18,26,.86); border-radius: 999px; padding: 12px 28px 12px 16px; box-shadow: 0 6px 0 rgba(0,0,0,.35); }
+  .tag .dot { width: 22px; height: 22px; border-radius: 50%; }
+  #failTag .dot { background: #ff3b3b; box-shadow: 0 0 18px #ff3b3b; }
+  #partTag .dot { background: #31e07a; box-shadow: 0 0 18px #31e07a; }
+  #partTag .en { color: #ffd23f; }
+  /* Time-skip text (on white) */
+  #skip { position: absolute; left: 0; right: 0; top: 860px; text-align: center; font-weight: 700; font-size: 64px; color: #2a2a2a; opacity: 0; }
+  /* One-word captions: centre at 70% height */
+  #cap { position: absolute; left: 0; right: 0; top: 1344px; transform: translateY(-50%); text-align: center; }
+  #cap span { display: inline-block; font-weight: 700; font-size: 82px; color: #fff; line-height: 1.25;
+    -webkit-text-stroke: 14px #000; paint-order: stroke fill; text-shadow: 5px 6px 0 rgba(0,0,0,.6); transform-origin: center; }
+  #white { position: absolute; inset: 0; background: #fff8ec; opacity: 0; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="c" width="1080" height="1920"></canvas>
+  <div id="white"></div>
+  <div class="hud">
+    <div id="brand"><span class="yt"></span>உலகம் அறிவோம்</div>
+    <div id="tempChip" class="chip"><span class="ic">☀</span>38°C</div>
+    <div id="checklist" class="chip"><span class="ic">?</span>Compressor</div>
+    <div id="failTag" class="tag"><div class="pill"><span class="dot"></span>தயிர் புளிச்சுடுச்சு</div></div>
+    <div id="partTag" class="tag"><div class="pill"><span class="dot"></span>இது <span class="en">Compressor</span></div></div>
+    <div id="skip">2 மணி நேரம் கழிச்சு…</div>
+    <div id="cap"><span id="capWord"></span></div>
+  </div>
+</div>
+<script type="importmap">
+{ "imports": { "three": "/node_modules/three/build/three.module.js", "three/addons/": "/node_modules/three/examples/jsm/" } }
+</script>
+<script type="module" src="/scene.js"></script>
+</body>
+</html>

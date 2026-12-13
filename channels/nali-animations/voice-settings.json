@@ -1,0 +1,15 @@
+{
+  "engine": "auto",
+  "geminiModel": "gemini-3.8-flash-tts",
+  "geminiVoice": "Aoede",
+  "geminiStyle": "Clear neutral international English storyteller, curious and respectful, natural flow with minimal pauses between clauses",
+  "edgeVoice": "en-US-AvaNeural",
+  "rate": "+15%",
+  "speechTempo": 1.4,
+  "bedStyle": "calm",
+  "fps": 30,
+  "leadSeconds": 0.035,
+  "breathSeconds": 0.22,
+  "tailSeconds": 0.4,
+  "lufs": -14.5
+}

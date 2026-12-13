@@ -1,0 +1,145 @@
+{
+  "channel": "ulagamarivom",
+  "episode": "ep29-bus-kerb",
+  "duration": 52.2,
+  "words": 134,
+  "wordsPerSecond": 2.57,
+  "lines": [
+    {
+      "line": 1,
+      "beat": "Surprise",
+      "start": 0.0,
+      "end": 3.433,
+      "speechSeconds": 3.157,
+      "slotSeconds": 3.433,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "முன் சக்கரம் தாண்டிடுச்சு… அட, பின் சக்கரம் மட்டும் எப்படி மேல ஏறுச்சு?"
+    },
+    {
+      "line": 2,
+      "beat": "Replay",
+      "start": 3.433,
+      "end": 6.933,
+      "speechSeconds": 3.222,
+      "slotSeconds": 3.5,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "ஒரு செகண்ட்… கொஞ்சம் பின்னாடி போவோம். இப்ப இந்த மஞ்சள் கோட்டைப் பாருங்க."
+    },
+    {
+      "line": 3,
+      "beat": "Evidence",
+      "start": 6.933,
+      "end": 11.167,
+      "speechSeconds": 3.976,
+      "slotSeconds": 4.233,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "இது முன் சக்கரம் போன பாதை. ஆனா பின் சக்கரம் அந்தக் கோட்டை விட்டுட்டு, உள்ளே வருது பாருங்க!"
+    },
+    {
+      "line": 4,
+      "beat": "X-ray",
+      "start": 11.167,
+      "end": 17.133,
+      "speechSeconds": 5.703,
+      "slotSeconds": 5.967,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "ஸ்டியரிங்கைத் திருப்புனதும், இந்த பஸ்ல முன்னாடி இருக்குற ரெண்டு சக்கரமும் இடது பக்கம் திரும்புது. பின்னாடி இருக்குற சக்கரங்கள் அப்படி திரும்பாது."
+    },
+    {
+      "line": 5,
+      "beat": "Why",
+      "start": 17.133,
+      "end": 26.967,
+      "speechSeconds": 9.557,
+      "slotSeconds": 9.833,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "மேல இருந்து பாருங்க. ஒரே வளைவுல முன் சக்கரம் பெரிய வட்டத்துல போகுது. பின் சக்கரம் சின்ன வட்டத்துல போகுது. இதான் Off-tracking! அதனாலதான் பின் சக்கரம் நடைபாதை மேல ஏறிடுச்சு."
+    },
+    {
+      "line": 6,
+      "beat": "Car comparison",
+      "start": 26.967,
+      "end": 34.267,
+      "speechSeconds": 7.042,
+      "slotSeconds": 7.3,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "காருக்கும் இப்படித்தான் நடக்கும். ஆனா பஸ்ல முன் சக்கரத்துக்கும் பின் சக்கரத்துக்கும் Wheelbase அதிகம். அதனால பாதையும் இன்னும் அதிகமா பிரியுது."
+    },
+    {
+      "line": 7,
+      "beat": "Payoff",
+      "start": 34.267,
+      "end": 42.233,
+      "speechSeconds": 7.711,
+      "slotSeconds": 7.967,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "இப்ப அதே பஸ், அதே வளைவு. இந்த முறை டிரைவர் கொஞ்சம் முன்னாடி போயி அகலமா திருப்புறாரு. பார்த்தீங்களா? இப்ப பின் சக்கரத்துக்கும் இடம் கிடைச்சிடுச்சு!"
+    },
+    {
+      "line": 8,
+      "beat": "Recap",
+      "start": 42.233,
+      "end": 46.5,
+      "speechSeconds": 4.004,
+      "slotSeconds": 4.267,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "இப்ப நீங்க பஸ் திரும்பும்போது பின் சக்கரம் ஏன் உள்ளே வருதுன்னு ஜீரோல இருந்து பாத்துட்டீங்க!"
+    },
+    {
+      "line": 9,
+      "beat": "Subscribe",
+      "start": 46.5,
+      "end": 51.8,
+      "speechSeconds": 5.037,
+      "slotSeconds": 5.3,
+      "provider": "gemini:gemini-3.8-flash-tts:ta-in-assistant-3",
+      "text": "இன்னும் இதுமாதிரி தினமும் பாக்குற விஷயங்களுக்குப் பின்னாடி இருக்குற அறிவியலை தெரிஞ்சுக்க, உலகம் அறிவோம் சேனலை சப்ஸ்கிரைப் பண்ணுங்க!"
+    }
+  ],
+  "cues": [
+    {
+      "time": 0.0,
+      "type": "hook"
+    },
+    {
+      "time": 1.55,
+      "type": "fail"
+    },
+    {
+      "time": 3.433,
+      "type": "measure"
+    },
+    {
+      "time": 6.933,
+      "type": "measure"
+    },
+    {
+      "time": 11.167,
+      "type": "reveal"
+    },
+    {
+      "time": 17.133,
+      "type": "detail"
+    },
+    {
+      "time": 26.967,
+      "type": "measure"
+    },
+    {
+      "time": 34.267,
+      "type": "reveal"
+    },
+    {
+      "time": 39.853,
+      "type": "check"
+    },
+    {
+      "time": 42.233,
+      "type": "detail"
+    },
+    {
+      "time": 46.5,
+      "type": "measure"
+    }
+  ]
+}
