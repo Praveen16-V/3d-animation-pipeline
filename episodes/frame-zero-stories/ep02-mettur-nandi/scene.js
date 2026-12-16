@@ -99,7 +99,7 @@ function renderAt(t) {
   t = Math.max(0, Math.min(DURATION - 1e-4, t));
   const k = easeInOut(t / DURATION);
 
-  POSES.stand(hero, t);
+  hero.pose(POSES.stand);
   sky.update(t, camera);
 
   // Slow orbit and push-in so the set reads as a live camera, not a still.
