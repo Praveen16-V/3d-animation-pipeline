@@ -9,7 +9,7 @@
     "review": "node .claude/skills/director/scripts/review-frames.mjs"
   },
   "dependencies": {
-    "puppeteer-core": "^24.43.1",
+    "puppeteer-core": "^26.2.0",
     "three": "^0.180.0"
   }
 }
