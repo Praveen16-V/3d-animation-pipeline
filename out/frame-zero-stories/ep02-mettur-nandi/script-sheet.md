@@ -50,3 +50,19 @@ Rejected: Option A, which is too close to the hook's own answer. Option B, which
 2. Keep the drought/farmers angle, or stay purely on the relocation and heritage story?
 3. Use the Mysore-rulers attribution (with "according to historians"), or drop the builder claim entirely?
 4. Okay to re-check the reservoir level and the church status just before the script is locked?
+
+## Full spoken script — DRAFT v1 (pending owner approval; Tamil needs native review)
+Target ~55 s. Each line lands in its beat; timings are set after the voice is built.
+
+| Beat | Time | Spoken line (Tamil draft) | Source for the claim |
+|---|---|---|---|
+| Hook | 0.0 s | தண்ணி குறைஞ்சா மட்டும் வெளியே வர்ற இந்த நந்தி, ஏன் மத்த நேரமெல்லாம் தண்ணிக்குள்ளயே இருக்கு? | Dam and submersion: see sources above |
+| Stakes | 5–14 s | 1934-ல மேட்டூர் அணை திறக்கப்பட்டுச்சு. அதுக்காக சுத்தி இருந்த சுமார் 26 கிராமங்கள் காலி பண்ணப்பட்டுச்சு. | Daily Pioneer; The Hindu 2018; SANDRP |
+| Act | 14–26 s | ஊர் மக்கள் வெளியேறினாங்க. ஆனா அவங்க கும்பிட்ட கோவிலையும், அதோட பெரிய நந்தியையும் அப்படியே விட்டுட்டுப் போனாங்க. தண்ணி மெல்ல ஏறி, எல்லாத்தையும் மூடிடுச்சு. | TOI 2023; The Hindu 2018 |
+| Tension | 26–32 s | மழை பொய்க்கும்போது தண்ணி குறையும். அப்போ நந்தி மெல்ல வெளியே தெரியும். இந்த அக்டோபர்ல, தண்ணி 60 அடிக்குக் கீழே போனப்போ, நந்தி முழுசா தெரிஞ்சுச்சு. | Afternoon News 16 Oct 2026; TOI 15 Oct 2026 |
+| Twist | 32–36 s | நந்தி ரொம்பப் பெரிசு. அதை வேற இடத்துக்கு நகர்த்த முடியல — உள்ளூர் மக்கள் இப்படித்தான் சொல்றாங்க. | The Hindu 2017 (local account; attributed) |
+| "ஏன் தெரியுமா?" | 36–46 s | ஏன் தெரியுமா? அணையில தண்ணி 120 அடி வரைக்கும் தேங்கும். அதனால, நல்ல மழை பெய்ஞ்சதும், நந்தி பல வருஷம் தண்ணிக்குள்ளயே மறைஞ்சிருக்கும். | Reservoir full level 120 ft: Daily Pioneer |
+| Reversal | 46–50 s | மழை திரும்பி வந்ததும், தண்ணி ஏறி நந்தி மறுபடியும் மூழ்கிடும். | Seasonal pattern: The Hindu 2017 |
+| Payoff | 50–54.3 s | அதனால, இந்த நந்தி வெளியே வர்றது, ஊரு இருந்த நினைவை நமக்குக் காட்டுற நேரம் மட்டும்தான். | Callback to the hook |
+
+**Dropped on purpose:** the builder attribution (Mysore rulers vs Tipu Sultan), and the 20 ft vs 21 ft size. Neither is in the spoken script.
