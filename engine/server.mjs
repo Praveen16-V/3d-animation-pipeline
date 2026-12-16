@@ -134,7 +134,7 @@ export function startServer(projectDir, port = 5181) {
     }
   });
 
-  return new Promise(resolve => server.listen(port, '127.0.0.1', () => resolve(server)));
+  return new Promise(resolve => server.listen(port, process.env.HOST || '127.0.0.1', () => resolve(server)));
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {

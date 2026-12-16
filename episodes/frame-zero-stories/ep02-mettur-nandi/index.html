@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ta">
+<head>
+<meta charset="utf-8">
+<title>Frame Zero Stories — episode starter</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/hud.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="c" width="1080" height="1920"></canvas>
+  <div class="hud">
+    <div id="wm" data-hud="watermark">@theframezerostories</div>
+    <div id="pills"></div>
+    <div id="cap"><span id="capWord" data-hud="caption"></span></div>
+  </div>
+</div>
+<div id="player">
+  <button id="play">⏸ Pause</button>
+  <button id="prev" title="Previous frame (←)">◀ 1f</button>
+  <button id="next" title="Next frame (→)">1f ▶</button>
+  <input id="scrub" type="range" min="0" max="149" step="1" value="0">
+  <span id="time">0.00 s · f0</span>
+  <span id="fps"></span>
+</div>
+<audio id="voice" src="/voice.mp3" preload="none"></audio>
+<script type="importmap">
+{
+  "imports": {
+    "three": "/node_modules/three/build/three.module.js",
+    "three/addons/": "/node_modules/three/examples/jsm/"
+  }
+}
+</script>
+<script type="module" src="/scene.js"></script>
+<script type="module" src="/engine/preview.js"></script>
+</body>
+</html>
