@@ -13,7 +13,6 @@ This workspace is a multi-channel 3D vertical-video (1080×1920, 30 fps) animati
 | `ilan-frames` | Ilan Frames | [channel.md](channels/ilan-frames/channel.md) · [production-rules.md](channels/ilan-frames/production-rules.md) · [SKILL.md](.agents/skills/ilan-frames/SKILL.md) | [voice-settings.json](channels/ilan-frames/voice-settings.json) | `episodes/_template/` |
 | `samayal-ragasiyam` | Samayal Ragasiyam / Cooking Ragasiyam (`@cookingragasiyam`) | [channel.md](channels/samayal-ragasiyam/channel.md) · [tamil-3d-cooking.md](channels/samayal-ragasiyam/tamil-3d-cooking.md) · [SKILL.md](.agents/skills/samayal-ragasiyam/SKILL.md) | [voice-settings.json](channels/samayal-ragasiyam/voice-settings.json) | `episodes/_template/` |
 | `topple-lab` | Topple Lab (`@topplelab`) | [channel.md](channels/topple-lab/channel.md) · [BRAND.md](channels/topple-lab/BRAND.md) · [SKILL.md](.agents/skills/topple-lab/SKILL.md) | — *(ASMR foley, no voiceover)* | `episodes/_template/` |
-| `one-rule-fights` | One Rule Fights | [channel.md](channels/one-rule-fights/channel.md) | — | `episodes/_template/` |
 
 ## Core Workflow (all channels)
 
