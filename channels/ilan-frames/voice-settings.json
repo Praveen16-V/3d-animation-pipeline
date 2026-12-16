@@ -1,0 +1,16 @@
+{
+  "_about": "Default English comedy voice settings for Ilan Frames. Compatible with .claude/skills/director/scripts/build_voice.py.",
+  "engine": "auto",
+  "geminiModel": "gemini-3.8-flash-tts",
+  "geminiVoice": "Puck",
+  "geminiStyle": "Expressive, punchy cartoon comedy character speaking crisp casual English with snappy comedic timing and lively inflection",
+  "edgeVoice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "speechTempo": 1.05,
+  "bedStyle": "cinematic",
+  "fps": 30,
+  "leadSeconds": 0.04,
+  "breathSeconds": 0.18,
+  "tailSeconds": 0.35,
+  "lufs": -14.3
+}

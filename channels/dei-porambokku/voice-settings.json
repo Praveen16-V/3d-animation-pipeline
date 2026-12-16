@@ -1,0 +1,17 @@
+{
+  "_about": "Default narrator/hero voice for Dei Porambokku (@deiporambokku) — Pandi in colloquial Chennai Tamil. Compatible with .claude/skills/director/scripts/build_voice.py.",
+  "engine": "auto",
+  "geminiModel": "gemini-3.8-flash-tts",
+  "geminiFallbackModel": "gemini-2.5-flash-preview-tts",
+  "geminiVoice": "Fenrir",
+  "geminiStyle": "Natural, expressive colloquial Chennai Tamil young man in a domestic comedy sketch, punchy comic timing, animated and relatable, never a newsreader",
+  "edgeVoice": "ta-IN-ValluvarNeural",
+  "rate": "+8%",
+  "speechTempo": 1.05,
+  "bedStyle": "calm",
+  "fps": 30,
+  "leadSeconds": 0.05,
+  "breathSeconds": 0.16,
+  "tailSeconds": 0.3,
+  "lufs": -14.0
+}

@@ -1,0 +1,16 @@
+{
+  "_about": "Default Spoken Tamil narrator voice for Samayal Ragasiyam / Cooking Ragasiyam (@cookingragasiyam) — Gemini Female Kore. Compatible with .claude/skills/director/scripts/build_voice.py.",
+  "engine": "auto",
+  "geminiModel": "gemini-3.8-flash-tts",
+  "geminiVoice": "Kore",
+  "geminiStyle": "Warm, lively, appetizing conversational spoken Tamil (pechu tamizh) female food storyteller explaining secret hotel/home cooking tips with crisp articulation and energetic pacing",
+  "edgeVoice": "ta-IN-PallaviNeural",
+  "rate": "+8%",
+  "speechTempo": 1.12,
+  "bedStyle": "calm",
+  "fps": 30,
+  "leadSeconds": 0.04,
+  "breathSeconds": 0.2,
+  "tailSeconds": 0.4,
+  "lufs": -14.0
+}

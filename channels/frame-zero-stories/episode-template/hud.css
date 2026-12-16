@@ -1,0 +1,111 @@
+/* Frame Zero Stories on-screen layer — Segment Zero Tamil style. */
+@font-face {
+  font-family: Montserrat;
+  src: url('/channels/frame-zero-stories/fonts/Montserrat[wght].ttf') format('truetype');
+  font-weight: 100 900;
+}
+@font-face {
+  font-family: Catamaran;
+  src: url('/channels/frame-zero-stories/fonts/Catamaran[wght].ttf') format('truetype');
+  font-weight: 100 900;
+}
+
+html, body { margin: 0; background: #000; overflow: hidden; }
+#stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; transform-origin: 0 0; }
+#c { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+.hud { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+
+/* Watermark: @theframezerostories — alternates top-left / top-right across shots */
+#wm {
+  position: absolute;
+  left: 120px;
+  top: 262px;
+  font-family: Montserrat, Catamaran, sans-serif;
+  font-weight: 700;
+  font-size: 25px;
+  letter-spacing: 0.06em;
+  color: rgba(255, 255, 255, 0.66);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+  white-space: nowrap;
+}
+
+/* Captions: 1 Tamil word (2 if short), white #FDFCFD, 14px outside stroke #0D0908, band y=1284..1394 */
+#cap {
+  position: absolute;
+  left: 0;
+  width: 1080px;
+  top: 1284px;
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#capWord {
+  font-family: Montserrat, Catamaran, sans-serif;
+  font-weight: 800;
+  font-size: 70px;
+  line-height: 1.35;
+  color: #FDFCFD;
+  white-space: nowrap;
+  -webkit-text-stroke: 14px #0D0908;
+  paint-order: stroke fill;
+  transform-origin: 50% 55%;
+}
+
+/* In-world dark pill labels (Segment Zero style) */
+.pill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 24px 10px 12px;
+  border-radius: 999px;
+  background: #2B312C;
+  color: #DAFFEC;
+  font-family: Montserrat, Catamaran, sans-serif;
+  font-weight: 800;
+  font-size: 38px;
+  line-height: 1.15;
+  white-space: nowrap;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35), inset 0 0 0 2px rgba(218, 255, 236, 0.18);
+  transform-origin: 50% 100%;
+}
+.pill .ic {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #D8B04D;
+  color: #1E2622;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  font-weight: 900;
+  flex: none;
+}
+.pill.noic { padding-left: 24px; }
+
+/* Preview player (never shown in render mode) */
+#player {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 64px;
+  display: none;
+  align-items: center;
+  gap: 12px;
+  padding: 0 16px;
+  background: #15181d;
+  color: #dfe4ea;
+  font: 14px 'Segoe UI', Arial, sans-serif;
+  box-sizing: border-box;
+}
+#player button { background: #2a3038; color: #fff; border: 0; border-radius: 8px; padding: 8px 12px; font: inherit; cursor: pointer; }
+#player button:hover { background: #3a424d; }
+#scrub { flex: 1; accent-color: #6BD9D0; }
+#time, #fps { font-variant-numeric: tabular-nums; min-width: 92px; }
+#fps { color: #8b96a3; min-width: 150px; text-align: right; }
+body.preview #player { display: flex; }

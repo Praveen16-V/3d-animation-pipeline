@@ -1,0 +1,31 @@
+{
+  "_about": "Narrator voice of 'Frame Zero Stories' = Gemini voice ta-in-assistant-3 (shared with Ulagam Arivom). Compatible with .claude/skills/director/scripts/build_voice.py.",
+  "_rules": [
+    "Gap between lines = speech end -> next speech start, 0.25-0.32 s (default 0.28); never more than 0.6 s of dead air.",
+    "Tempo only via ffmpeg atempo and never above 1.2: if a line is too long, shorten the Tamil script instead.",
+    "Do not use Gemini voice ta-in-csagent-6: it hallucinated long rambles."
+  ],
+  "engine": "auto",
+  "geminiModel": "gemini-3.8-flash-tts",
+  "geminiFallbackModel": "gemini-3.8-flash-lite-tts",
+  "geminiVoice": "ta-in-assistant-3",
+  "geminiStyle": "Calm, warm, crystal-clear conversational spoken Tamil (pechu tamizh) female teacher explaining smoothly at a brisk natural flow (~155 words per minute, ~2.55 words per second), crisp articulation, minimal pauses between clauses, never slow or overly dramatic",
+  "edgeVoice": "ta-IN-PallaviNeural",
+  "rate": "+8%",
+  "speechTempo": 1.2,
+  "maxTempo": 1.2,
+  "bedStyle": "calm",
+  "fps": 30,
+  "leadSeconds": 0.2,
+  "breathSeconds": 0.28,
+  "maxGap": 0.6,
+  "tailSeconds": 0.6,
+  "lufs": -14.0,
+  "captionWords": [1, 2],
+  "captionMaxChars": 16,
+  "maxDuration": 59.0,
+  "referenceEpisode": "emden (M:\\001 - My Youtube Channels\\namaku deriyathathu\\work\\2026-12-13-segment-zero-style)",
+  "avoidVoices": {
+    "ta-in-csagent-6": "hallucinated long rambles on Ulagam Arivom"
+  }
+}

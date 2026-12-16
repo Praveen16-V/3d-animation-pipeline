@@ -27,6 +27,8 @@ is not approval.
 
 For Ulagam Arivom only, read and apply [the channel realism skill](../../../.agents/skills/ulagamarivom-realism/SKILL.md) before visual planning, building or review. Include it in delegated briefs and independent review materials. Carry its visual evidence into both Gate A and Gate B.
 
+For any other channel (`frame-zero-stories`, `nali-animations`, `dei-porambokku`, `ilan-frames`, `samayal-ragasiyam`, `topple-lab`, `one-rule-fights`), read `AGENTS.md`, `channels/<channel>/channel.md`, and its matching skill in `.claude/skills/<channel>/SKILL.md` (mirrored in `.agents/skills/<channel>/SKILL.md`) before Gate 1, and use `channels/<channel>/episode-template/` when present.
+
 1. Read the channel page `channels/<channel>/channel.md` at the pipeline root (brand, audience, targets,
    banned things). For a new channel, copy `channels/_template/` to `channels/<channel>/` and fill in `channel.md` and `voice-settings.json`.
    Every episode has its own source folder under `episodes/<channel>/<episode-id>/` (copy `episodes/_template/` to start) and its own output folder `out/<channel>/<episode-id>/`. Create

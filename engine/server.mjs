@@ -25,6 +25,7 @@ const MIME = {
   '.wav': 'audio/wav',
   '.mp3': 'audio/mpeg',
   '.woff2': 'font/woff2',
+  '.ttf': 'font/ttf',
 };
 
 function isContained(baseDir, targetPath) {
@@ -65,6 +66,8 @@ export function startServer(projectDir, port = 5181) {
       if (urlPath.startsWith('/engine/')) {
         filePath = safeJoin(PIPELINE_ROOT, urlPath);
       } else if (urlPath.startsWith('/assets/')) {
+        filePath = safeJoin(PIPELINE_ROOT, urlPath);
+      } else if (urlPath.startsWith('/channels/')) {
         filePath = safeJoin(PIPELINE_ROOT, urlPath);
       } else if (urlPath.startsWith('/node_modules/')) {
         const rootCandidate = safeJoin(PIPELINE_ROOT, urlPath);
